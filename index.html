@@ -82,11 +82,11 @@
           </div>
         </a>
 
-        <!-- Desktop Navigation Links matching section IDs -->
+        <!-- Desktop Navigation Links -->
         <nav aria-label="Main Navigation" class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-300">
           <a href="#order-section" id="nav-order" class="hover:text-amberAccent transition-colors py-1">UC প্যাক ও অর্ডার</a>
           <a href="#pricelist-section" id="nav-pricelist" class="hover:text-amberAccent transition-colors py-1">প্রাইস লিস্ট</a>
-          <a href="#howto-section" id="nav-howto" class="hover:text-amberAccent transition-colors py-1">অর্ডার নিয়ম</a>
+          <a href="#howto-section" id="nav-howto" class="hover:text-amberAccent transition-colors py-1">অর্ডার নিয়ম</a>
           <a href="#trust-section" id="nav-trust" class="hover:text-amberAccent transition-colors py-1">কেন আমরা</a>
           <a href="#faq-section" id="nav-faq" class="hover:text-amberAccent transition-colors py-1">FAQ</a>
         </nav>
@@ -98,7 +98,7 @@
               type="button"
               id="btn-lang-bn"
               onclick="setLanguage('bn')"
-              class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all cursor-pointer"
+              class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-amberAccent text-slate-950 shadow transition-all cursor-pointer"
             >
               বাংলা
             </button>
@@ -106,7 +106,7 @@
               type="button"
               id="btn-lang-en"
               onclick="setLanguage('en')"
-              class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all cursor-pointer"
+              class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-300 hover:text-white transition-all cursor-pointer"
             >
               English
             </button>
@@ -126,11 +126,11 @@
           <div class="lg:col-span-7 space-y-5">
             <div class="inline-flex flex-wrap items-center gap-2 rounded-full border border-amberAccent/30 bg-amberAccent/10 px-3.5 py-1.5 text-xs sm:text-sm font-semibold text-amber-300">
               <span class="h-2 w-2 rounded-full bg-emeraldAccent animate-pulse"></span>
-              <span id="hero-pill">Noob Gaming-এর সাথে যুক্ত • ম্যানুয়াল Player ID UC টপ-আপ</span>
+              <span id="hero-pill">Noob Gaming-এর সাথে যুক্ত • ম্যানুয়াল Player ID UC টপ-আপ</span>
             </div>
 
             <h1 id="hero-title" class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
-              সহজ ও নিরাপদ <span class="text-amberAccent">PUBG Mobile UC</span> টপ-আপ — শুধু <span class="text-cyanAccent">Player ID</span> দিয়ে
+              সহজ ও নিরাপদ <span class="text-amberAccent">PUBG Mobile UC</span> টপ-আপ — শুধু <span class="text-cyanAccent">Player ID</span> দিয়ে
             </h1>
 
             <p id="hero-subtitle" class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
@@ -196,42 +196,37 @@
                 </div>
                 <div class="rounded-xl bg-obsidian/75 border border-slate-800 p-3.5">
                   <p id="hero-stat-max" class="text-xs text-slate-400">সর্বোচ্চ প্যাক</p>
-                  <p class="font-display text-lg font-extrabold text-cyanAccent mt-1">1800 UC</p>
-                  <p class="text-xs font-semibold text-slate-300">3310 BDT</p>
+                  <p class="font-display text-lg font-extrabold text-cyanAccent mt-1">24300 UC</p>
+                  <p class="text-xs font-semibold text-slate-300">39200 BDT</p>
                 </div>
               </div>
 
-              <div class="rounded-xl bg-obsidian/75 border border-slate-800 p-3.5 space-y-2">
+              <div class="rounded-xl bg-obsidian/85 border border-slate-800 p-3.5 space-y-2">
                 <div class="flex items-center justify-between gap-2">
                   <span id="hero-pay-label" class="text-xs font-semibold text-slate-400">
                     Personal পেমেন্ট নম্বর (সব ৪ মাধ্যম)
                   </span>
-                  <span class="text-[11px] font-mono text-amber-300 bg-amberAccent/10 px-2 py-0.5 rounded">
-                    Personal
-                  </span>
-                </div>
-                <div class="flex items-center justify-between gap-2">
-                  <span class="font-mono text-base sm:text-lg font-bold text-white tracking-wide">
-                    01866634216
-                  </span>
                   <button
                     type="button"
                     onclick="copyPaymentNumber()"
-                    class="inline-flex items-center gap-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600/80 px-3 py-1.5 text-xs font-bold text-amber-300 transition-colors cursor-pointer"
+                    class="rounded-lg bg-amberAccent/15 hover:bg-amberAccent/25 border border-amberAccent/40 px-2.5 py-1 text-xs font-bold text-amber-300 transition-colors cursor-pointer"
                   >
                     <span id="hero-copy-num-text">কপি করুন</span>
                   </button>
                 </div>
-                <p id="hero-channels-text" class="text-xs text-slate-400">
+                <p class="font-mono text-base sm:text-lg font-extrabold text-white tracking-wider">
+                  01866634216
+                </p>
+                <p id="hero-channels-text" class="text-xs text-cyan-200/90">
                   bKash Personal • Nagad Personal • Rocket Personal • Upay Personal
                 </p>
               </div>
 
-              <div class="flex items-start gap-2.5 rounded-xl bg-amberAccent/10 border border-amberAccent/25 p-3 text-xs text-amber-200/95">
-                <span class="text-base leading-none mt-0.5">⚠️</span>
-                <p id="hero-safety-tip">
-                  অর্ডার পাঠানোর আগে Player ID (UID)-র প্রতিটি সংখ্যা যাচাই করুন। অ্যাকাউন্টের পাসওয়ার্ড কখনোই প্রয়োজন হয় না।
-                </p>
+              <div class="rounded-xl bg-amberAccent/10 border border-amberAccent/25 p-3 text-xs text-amber-100/95 leading-relaxed">
+                <span class="font-bold">⚠️</span>
+                <span id="hero-safety-tip">
+                  অর্ডার পাঠানোর আগে Player ID (UID)-র প্রতিটি সংখ্যা যাচাই করুন। অ্যাকাউন্টের পাসওয়ার্ড কখনোই প্রয়োজন হয় না।
+                </span>
               </div>
             </div>
           </div>
@@ -242,7 +237,7 @@
     <!-- Main UC Package Selector & Order Builder Section -->
     <section id="order-section" class="py-12 sm:py-16 border-b border-slate-800/80">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10">
-        <!-- Step 1: 12 Interactive UC Package Cards -->
+        <!-- Step 1: 10 Interactive UC Package Cards (Always Visible in DOM) -->
         <div class="space-y-4">
           <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
             <div>
@@ -258,8 +253,117 @@
             </p>
           </div>
 
-          <div id="uc-packages-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
-            <!-- Dynamically rendered -->
+          <!-- Static initial DOM cards guarantee immediate visibility even before JS runs, then sync dynamically -->
+          <div id="uc-packages-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+            <button type="button" data-pack-card="60uc" onclick="selectPackage('60uc', false)" aria-pressed="true" class="text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 bg-gradient-to-b from-amberAccent/20 to-surfaceAlt border-amberAccent shadow-goldGlow ring-1 ring-amberAccent/50">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-display text-lg sm:text-xl font-extrabold text-white">60 UC</span>
+                <span data-pack-badge class="rounded-full px-2.5 py-0.5 text-[11px] font-bold bg-amberAccent text-slate-950">নির্বাচিত</span>
+              </div>
+              <div>
+                <p data-pack-price class="font-display text-xl sm:text-2xl font-extrabold text-amberAccent">133 BDT</p>
+                <p data-pack-method class="text-xs text-slate-400 mt-0.5">Player ID (UID) Manual Top-Up</p>
+              </div>
+            </button>
+
+            <button type="button" data-pack-card="120uc" onclick="selectPackage('120uc', false)" aria-pressed="false" class="text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 glass-card hover:border-slate-500/80">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-display text-lg sm:text-xl font-extrabold text-white">120 UC</span>
+                <span data-pack-badge class="rounded-full px-2.5 py-0.5 text-[11px] font-bold bg-slate-800 text-slate-300">সিলেক্ট করুন</span>
+              </div>
+              <div>
+                <p data-pack-price class="font-display text-xl sm:text-2xl font-extrabold text-cyanAccent">265 BDT</p>
+                <p data-pack-method class="text-xs text-slate-400 mt-0.5">Player ID (UID) Manual Top-Up</p>
+              </div>
+            </button>
+
+            <button type="button" data-pack-card="180uc" onclick="selectPackage('180uc', false)" aria-pressed="false" class="text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 glass-card hover:border-slate-500/80">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-display text-lg sm:text-xl font-extrabold text-white">180 UC</span>
+                <span data-pack-badge class="rounded-full px-2.5 py-0.5 text-[11px] font-bold bg-slate-800 text-slate-300">সিলেক্ট করুন</span>
+              </div>
+              <div>
+                <p data-pack-price class="font-display text-xl sm:text-2xl font-extrabold text-cyanAccent">398 BDT</p>
+                <p data-pack-method class="text-xs text-slate-400 mt-0.5">Player ID (UID) Manual Top-Up</p>
+              </div>
+            </button>
+
+            <button type="button" data-pack-card="325uc" onclick="selectPackage('325uc', false)" aria-pressed="false" class="text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 glass-card hover:border-slate-500/80">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-display text-lg sm:text-xl font-extrabold text-white">325 UC</span>
+                <span data-pack-badge class="rounded-full px-2.5 py-0.5 text-[11px] font-bold bg-slate-800 text-slate-300">সিলেক্ট করুন</span>
+              </div>
+              <div>
+                <p data-pack-price class="font-display text-xl sm:text-2xl font-extrabold text-cyanAccent">665 BDT</p>
+                <p data-pack-method class="text-xs text-slate-400 mt-0.5">Player ID (UID) Manual Top-Up</p>
+              </div>
+            </button>
+
+            <button type="button" data-pack-card="660uc" onclick="selectPackage('660uc', false)" aria-pressed="false" class="text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 glass-card hover:border-slate-500/80">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-display text-lg sm:text-xl font-extrabold text-white">660 UC</span>
+                <span data-pack-badge class="rounded-full px-2.5 py-0.5 text-[11px] font-bold bg-slate-800 text-slate-300">সিলেক্ট করুন</span>
+              </div>
+              <div>
+                <p data-pack-price class="font-display text-xl sm:text-2xl font-extrabold text-cyanAccent">1,340 BDT</p>
+                <p data-pack-method class="text-xs text-slate-400 mt-0.5">Player ID (UID) Manual Top-Up</p>
+              </div>
+            </button>
+
+            <button type="button" data-pack-card="1800uc" onclick="selectPackage('1800uc', false)" aria-pressed="false" class="text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 glass-card hover:border-slate-500/80">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-display text-lg sm:text-xl font-extrabold text-white">1800 UC</span>
+                <span data-pack-badge class="rounded-full px-2.5 py-0.5 text-[11px] font-bold bg-slate-800 text-slate-300">সিলেক্ট করুন</span>
+              </div>
+              <div>
+                <p data-pack-price class="font-display text-xl sm:text-2xl font-extrabold text-cyanAccent">3,310 BDT</p>
+                <p data-pack-method class="text-xs text-slate-400 mt-0.5">Player ID (UID) Manual Top-Up</p>
+              </div>
+            </button>
+
+            <button type="button" data-pack-card="3850uc" onclick="selectPackage('3850uc', false)" aria-pressed="false" class="text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 glass-card hover:border-slate-500/80">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-display text-lg sm:text-xl font-extrabold text-white">3850 UC</span>
+                <span data-pack-badge class="rounded-full px-2.5 py-0.5 text-[11px] font-bold bg-slate-800 text-slate-300">সিলেক্ট করুন</span>
+              </div>
+              <div>
+                <p data-pack-price class="font-display text-xl sm:text-2xl font-extrabold text-cyanAccent">6,550 BDT</p>
+                <p data-pack-method class="text-xs text-slate-400 mt-0.5">Player ID (UID) Manual Top-Up</p>
+              </div>
+            </button>
+
+            <button type="button" data-pack-card="8100uc" onclick="selectPackage('8100uc', false)" aria-pressed="false" class="text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 glass-card hover:border-slate-500/80">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-display text-lg sm:text-xl font-extrabold text-white">8100 UC</span>
+                <span data-pack-badge class="rounded-full px-2.5 py-0.5 text-[11px] font-bold bg-slate-800 text-slate-300">সিলেক্ট করুন</span>
+              </div>
+              <div>
+                <p data-pack-price class="font-display text-xl sm:text-2xl font-extrabold text-cyanAccent">13,200 BDT</p>
+                <p data-pack-method class="text-xs text-slate-400 mt-0.5">Player ID (UID) Manual Top-Up</p>
+              </div>
+            </button>
+
+            <button type="button" data-pack-card="16200uc" onclick="selectPackage('16200uc', false)" aria-pressed="false" class="text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 glass-card hover:border-slate-500/80">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-display text-lg sm:text-xl font-extrabold text-white">16200 UC</span>
+                <span data-pack-badge class="rounded-full px-2.5 py-0.5 text-[11px] font-bold bg-slate-800 text-slate-300">সিলেক্ট করুন</span>
+              </div>
+              <div>
+                <p data-pack-price class="font-display text-xl sm:text-2xl font-extrabold text-cyanAccent">26,000 BDT</p>
+                <p data-pack-method class="text-xs text-slate-400 mt-0.5">Player ID (UID) Manual Top-Up</p>
+              </div>
+            </button>
+
+            <button type="button" data-pack-card="24300uc" onclick="selectPackage('24300uc', false)" aria-pressed="false" class="text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 glass-card hover:border-slate-500/80">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-display text-lg sm:text-xl font-extrabold text-white">24300 UC</span>
+                <span data-pack-badge class="rounded-full px-2.5 py-0.5 text-[11px] font-bold bg-slate-800 text-slate-300">সিলেক্ট করুন</span>
+              </div>
+              <div>
+                <p data-pack-price class="font-display text-xl sm:text-2xl font-extrabold text-cyanAccent">39,200 BDT</p>
+                <p data-pack-method class="text-xs text-slate-400 mt-0.5">Player ID (UID) Manual Top-Up</p>
+              </div>
+            </button>
           </div>
         </div>
 
@@ -289,7 +393,16 @@
                 onchange="selectPackage(this.value, false)"
                 class="w-full rounded-xl bg-obsidian/90 border border-slate-700 focus:border-amberAccent focus:ring-2 focus:ring-amberAccent/25 px-4 py-3 text-sm sm:text-base font-bold text-white outline-none transition-all cursor-pointer"
               >
-                <!-- Dynamically populated -->
+                <option value="60uc" selected>60 UC — 133 BDT</option>
+                <option value="120uc">120 UC — 265 BDT</option>
+                <option value="180uc">180 UC — 398 BDT</option>
+                <option value="325uc">325 UC — 665 BDT</option>
+                <option value="660uc">660 UC — 1,340 BDT</option>
+                <option value="1800uc">1800 UC — 3,310 BDT</option>
+                <option value="3850uc">3850 UC — 6,550 BDT</option>
+                <option value="8100uc">8100 UC — 13,200 BDT</option>
+                <option value="16200uc">16200 UC — 26,000 BDT</option>
+                <option value="24300uc">24300 UC — 39,200 BDT</option>
               </select>
             </div>
 
@@ -347,7 +460,22 @@
               </div>
 
               <div id="payment-channels-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-                <!-- Dynamically rendered -->
+                <button type="button" data-pay-btn="bKash" onclick="selectPaymentChannel('bKash')" aria-pressed="true" class="rounded-xl p-3 text-left border transition-all cursor-pointer bg-cyanAccent/15 border-cyanAccent text-white shadow-cyanGlow">
+                  <p class="text-xs sm:text-sm font-extrabold leading-snug">bKash Personal</p>
+                  <p class="font-mono text-[11px] text-cyanAccent mt-0.5">01866634216</p>
+                </button>
+                <button type="button" data-pay-btn="Nagad" onclick="selectPaymentChannel('Nagad')" aria-pressed="false" class="rounded-xl p-3 text-left border transition-all cursor-pointer bg-obsidian/80 border-slate-700/80 text-slate-300 hover:border-slate-500">
+                  <p class="text-xs sm:text-sm font-extrabold leading-snug">Nagad Personal</p>
+                  <p class="font-mono text-[11px] text-slate-400 mt-0.5">01866634216</p>
+                </button>
+                <button type="button" data-pay-btn="Rocket" onclick="selectPaymentChannel('Rocket')" aria-pressed="false" class="rounded-xl p-3 text-left border transition-all cursor-pointer bg-obsidian/80 border-slate-700/80 text-slate-300 hover:border-slate-500">
+                  <p class="text-xs sm:text-sm font-extrabold leading-snug">Rocket Personal</p>
+                  <p class="font-mono text-[11px] text-slate-400 mt-0.5">01866634216</p>
+                </button>
+                <button type="button" data-pay-btn="Upay" onclick="selectPaymentChannel('Upay')" aria-pressed="false" class="rounded-xl p-3 text-left border transition-all cursor-pointer bg-obsidian/80 border-slate-700/80 text-slate-300 hover:border-slate-500">
+                  <p class="text-xs sm:text-sm font-extrabold leading-snug">Upay Personal</p>
+                  <p class="font-mono text-[11px] text-slate-400 mt-0.5">01866634216</p>
+                </button>
               </div>
 
               <!-- Payment Number & One-Click Copy Controls -->
@@ -416,11 +544,11 @@
             <dl class="space-y-2.5 text-sm">
               <div class="flex items-center justify-between gap-3 py-1 border-b border-slate-800/70">
                 <dt id="sum-lbl-uid" class="text-slate-400">Player ID (UID):</dt>
-                <dd id="sum-val-uid" class="font-mono font-bold text-white text-right">এখনো দেওয়া হয়নি</dd>
+                <dd id="sum-val-uid" class="font-mono font-bold text-white text-right">এখনো দেওয়া হয়নি</dd>
               </div>
               <div class="flex items-center justify-between gap-3 py-1 border-b border-slate-800/70">
                 <dt id="sum-lbl-ign" class="text-slate-400">In-Game Name:</dt>
-                <dd id="sum-val-ign" class="font-semibold text-white text-right">এখনো দেওয়া হয়নি</dd>
+                <dd id="sum-val-ign" class="font-semibold text-white text-right">এখনো দেওয়া হয়নি</dd>
               </div>
               <div class="flex items-center justify-between gap-3 py-1 border-b border-slate-800/70">
                 <dt id="sum-lbl-pack" class="text-slate-400">UC প্যাক ও মূল্য:</dt>
@@ -500,7 +628,7 @@
                   onclick="shareOrCopySummaryAction()"
                   class="flex items-center justify-center gap-2 rounded-xl bg-surfaceAlt hover:bg-slate-700 border border-slate-600/80 text-white font-bold text-xs sm:text-sm py-3 px-4 transition-all cursor-pointer"
                 >
-                  <span id="btn-share-summary-label">শেয়ার / কপি সামারি</span>
+                  <span id="btn-share-summary-label">শেয়ার / কপি সামারি</span>
                 </button>
               </div>
             </div>
@@ -541,7 +669,86 @@
                 </tr>
               </thead>
               <tbody id="pricelist-tbody" class="divide-y divide-slate-800/80 text-sm">
-                <!-- Dynamically rendered -->
+                <tr data-price-row="60uc" class="bg-amberAccent/10 transition-colors">
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-bold text-white whitespace-nowrap">60 UC</td>
+                  <td data-price-method class="py-3.5 px-4 sm:px-6 text-slate-300 whitespace-nowrap">Player ID (UID) Manual Top-Up</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-extrabold text-amberAccent whitespace-nowrap">133 BDT</td>
+                  <td class="py-3.5 px-4 sm:px-6 text-right whitespace-nowrap">
+                    <button type="button" data-price-btn onclick="selectPackage('60uc', true)" class="rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer bg-amberAccent text-slate-950">নির্বাচিত</button>
+                  </td>
+                </tr>
+                <tr data-price-row="120uc" class="hover:bg-slate-800/40 transition-colors">
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-bold text-white whitespace-nowrap">120 UC</td>
+                  <td data-price-method class="py-3.5 px-4 sm:px-6 text-slate-300 whitespace-nowrap">Player ID (UID) Manual Top-Up</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-extrabold text-amberAccent whitespace-nowrap">265 BDT</td>
+                  <td class="py-3.5 px-4 sm:px-6 text-right whitespace-nowrap">
+                    <button type="button" data-price-btn onclick="selectPackage('120uc', true)" class="rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700">বেছে নিন</button>
+                  </td>
+                </tr>
+                <tr data-price-row="180uc" class="hover:bg-slate-800/40 transition-colors">
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-bold text-white whitespace-nowrap">180 UC</td>
+                  <td data-price-method class="py-3.5 px-4 sm:px-6 text-slate-300 whitespace-nowrap">Player ID (UID) Manual Top-Up</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-extrabold text-amberAccent whitespace-nowrap">398 BDT</td>
+                  <td class="py-3.5 px-4 sm:px-6 text-right whitespace-nowrap">
+                    <button type="button" data-price-btn onclick="selectPackage('180uc', true)" class="rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700">বেছে নিন</button>
+                  </td>
+                </tr>
+                <tr data-price-row="325uc" class="hover:bg-slate-800/40 transition-colors">
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-bold text-white whitespace-nowrap">325 UC</td>
+                  <td data-price-method class="py-3.5 px-4 sm:px-6 text-slate-300 whitespace-nowrap">Player ID (UID) Manual Top-Up</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-extrabold text-amberAccent whitespace-nowrap">665 BDT</td>
+                  <td class="py-3.5 px-4 sm:px-6 text-right whitespace-nowrap">
+                    <button type="button" data-price-btn onclick="selectPackage('325uc', true)" class="rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700">বেছে নিন</button>
+                  </td>
+                </tr>
+                <tr data-price-row="660uc" class="hover:bg-slate-800/40 transition-colors">
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-bold text-white whitespace-nowrap">660 UC</td>
+                  <td data-price-method class="py-3.5 px-4 sm:px-6 text-slate-300 whitespace-nowrap">Player ID (UID) Manual Top-Up</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-extrabold text-amberAccent whitespace-nowrap">1,340 BDT</td>
+                  <td class="py-3.5 px-4 sm:px-6 text-right whitespace-nowrap">
+                    <button type="button" data-price-btn onclick="selectPackage('660uc', true)" class="rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700">বেছে নিন</button>
+                  </td>
+                </tr>
+                <tr data-price-row="1800uc" class="hover:bg-slate-800/40 transition-colors">
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-bold text-white whitespace-nowrap">1800 UC</td>
+                  <td data-price-method class="py-3.5 px-4 sm:px-6 text-slate-300 whitespace-nowrap">Player ID (UID) Manual Top-Up</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-extrabold text-amberAccent whitespace-nowrap">3,310 BDT</td>
+                  <td class="py-3.5 px-4 sm:px-6 text-right whitespace-nowrap">
+                    <button type="button" data-price-btn onclick="selectPackage('1800uc', true)" class="rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700">বেছে নিন</button>
+                  </td>
+                </tr>
+                <tr data-price-row="3850uc" class="hover:bg-slate-800/40 transition-colors">
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-bold text-white whitespace-nowrap">3850 UC</td>
+                  <td data-price-method class="py-3.5 px-4 sm:px-6 text-slate-300 whitespace-nowrap">Player ID (UID) Manual Top-Up</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-extrabold text-amberAccent whitespace-nowrap">6,550 BDT</td>
+                  <td class="py-3.5 px-4 sm:px-6 text-right whitespace-nowrap">
+                    <button type="button" data-price-btn onclick="selectPackage('3850uc', true)" class="rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700">বেছে নিন</button>
+                  </td>
+                </tr>
+                <tr data-price-row="8100uc" class="hover:bg-slate-800/40 transition-colors">
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-bold text-white whitespace-nowrap">8100 UC</td>
+                  <td data-price-method class="py-3.5 px-4 sm:px-6 text-slate-300 whitespace-nowrap">Player ID (UID) Manual Top-Up</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-extrabold text-amberAccent whitespace-nowrap">13,200 BDT</td>
+                  <td class="py-3.5 px-4 sm:px-6 text-right whitespace-nowrap">
+                    <button type="button" data-price-btn onclick="selectPackage('8100uc', true)" class="rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700">বেছে নিন</button>
+                  </td>
+                </tr>
+                <tr data-price-row="16200uc" class="hover:bg-slate-800/40 transition-colors">
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-bold text-white whitespace-nowrap">16200 UC</td>
+                  <td data-price-method class="py-3.5 px-4 sm:px-6 text-slate-300 whitespace-nowrap">Player ID (UID) Manual Top-Up</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-extrabold text-amberAccent whitespace-nowrap">26,000 BDT</td>
+                  <td class="py-3.5 px-4 sm:px-6 text-right whitespace-nowrap">
+                    <button type="button" data-price-btn onclick="selectPackage('16200uc', true)" class="rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700">বেছে নিন</button>
+                  </td>
+                </tr>
+                <tr data-price-row="24300uc" class="hover:bg-slate-800/40 transition-colors">
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-bold text-white whitespace-nowrap">24300 UC</td>
+                  <td data-price-method class="py-3.5 px-4 sm:px-6 text-slate-300 whitespace-nowrap">Player ID (UID) Manual Top-Up</td>
+                  <td class="py-3.5 px-4 sm:px-6 font-display font-extrabold text-amberAccent whitespace-nowrap">39,200 BDT</td>
+                  <td class="py-3.5 px-4 sm:px-6 text-right whitespace-nowrap">
+                    <button type="button" data-price-btn onclick="selectPackage('24300uc', true)" class="rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700">বেছে নিন</button>
+                  </td>
+                </tr>
               </tbody>
             </table>
           </div>
@@ -554,7 +761,7 @@
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-8">
         <div>
           <span id="howto-kicker" class="text-xs font-bold uppercase tracking-wider text-cyanAccent">
-            সহজ প্রক্রিয়া
+            সহজ প্রক্রিয়া
           </span>
           <h2 id="howto-heading" class="text-2xl sm:text-3xl font-extrabold text-white mt-1">
             কীভাবে অর্ডার করবেন?
@@ -562,7 +769,7 @@
         </div>
 
         <div id="howto-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <!-- Dynamically rendered -->
+          <!-- Populated by renderHowToSteps() -->
         </div>
       </div>
     </section>
@@ -580,7 +787,7 @@
         </div>
 
         <div id="trust-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <!-- Dynamically rendered -->
+          <!-- Populated by renderTrustCards() -->
         </div>
       </div>
     </section>
@@ -598,7 +805,7 @@
         </div>
 
         <div id="faq-list" class="space-y-3">
-          <!-- Dynamically rendered -->
+          <!-- Populated by renderFaqList() -->
         </div>
       </div>
     </section>
@@ -661,7 +868,7 @@
       </div>
 
       <p id="wa-modal-desc" class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-        আপনার অর্ডার সামারি কপি করা হয়েছে এবং WhatsApp লিংক প্রস্তুত করা হয়েছে। চ্যাট খোলার পর মেসেজ বক্সে লেখা না থাকলে পেস্ট (Paste) করে পাঠিয়ে দিন।
+        আপনার অর্ডার সামারি কপি করা হয়েছে এবং WhatsApp লিংক প্রস্তুত করা হয়েছে। চ্যাট খোলার পর মেসেজ বক্সে লেখা না থাকলে পেস্ট (Paste) করে পাঠিয়ে দিন।
       </p>
 
       <div id="wa-modal-summary-block" class="space-y-1.5">
@@ -677,7 +884,7 @@
       </div>
 
       <div id="wa-modal-support-notice" class="hidden rounded-xl bg-cyanAccent/10 border border-cyanAccent/30 p-3 text-xs text-cyan-100">
-        সাধারণ জিজ্ঞাসা বা সহায়তার জন্য WhatsApp চ্যাট খুলবে—এতে কোনো অর্ডার সামারি যুক্ত করা হয়নি।
+        সাধারণ জিজ্ঞাসা বা সহায়তার জন্য WhatsApp চ্যাট খুলবে—এতে কোনো অর্ডার সামারি যুক্ত করা হয়নি।
       </div>
 
       <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-end gap-2.5 pt-1">
@@ -704,11 +911,8 @@
   </div>
 
   <script>
-    // Underlying WhatsApp link target (never rendered visibly as digits on UI or order text)
-    const WHATSAPP_TARGET_NUMBER = '8801799004999';
-    const WHATSAPP_BASE_URL = `https://wa.me/${WHATSAPP_TARGET_NUMBER}`;
+    // Centralized payment configuration: all channels are Personal on 01866634216
     const PAYMENT_NUMBER = '01866634216';
-
     const PAYMENT_CHANNELS = [
       { key: 'bKash', label: 'bKash Personal' },
       { key: 'Nagad', label: 'Nagad Personal' },
@@ -716,20 +920,21 @@
       { key: 'Upay', label: 'Upay Personal' },
     ];
 
-    // Exact 12 UC packages and BDT prices
+    // WhatsApp endpoint base URL (label shown in UI is always "WhatsApp")
+    const WHATSAPP_BASE_URL = 'https://wa.me/8801799004999';
+
+    // Exact 10 UC packages and BDT prices
     const UC_PACKAGES = [
       { id: '60uc', uc: 60, price: 133 },
-      { id: '120uc', uc: 120, price: 266 },
-      { id: '180uc', uc: 180, price: 399 },
-      { id: '240uc', uc: 240, price: 532 },
-      { id: '300uc', uc: 300, price: 665 },
-      { id: '325uc', uc: 325, price: 590 },
-      { id: '660uc', uc: 660, price: 1180 },
-      { id: '985uc', uc: 985, price: 1770 },
-      { id: '1320uc', uc: 1320, price: 2360 },
-      { id: '1480uc', uc: 1480, price: 2720 },
-      { id: '1645uc', uc: 1645, price: 2950 },
+      { id: '120uc', uc: 120, price: 265 },
+      { id: '180uc', uc: 180, price: 398 },
+      { id: '325uc', uc: 325, price: 665 },
+      { id: '660uc', uc: 660, price: 1340 },
       { id: '1800uc', uc: 1800, price: 3310 },
+      { id: '3850uc', uc: 3850, price: 6550 },
+      { id: '8100uc', uc: 8100, price: 13200 },
+      { id: '16200uc', uc: 16200, price: 26000 },
+      { id: '24300uc', uc: 24300, price: 39200 },
     ];
 
     // Storefront state with Bengali ('bn') active by default
@@ -751,12 +956,12 @@
         headerSub: 'PUBG Mobile Manual Player ID (UID) UC Top-Up',
         navOrder: 'UC প্যাক ও অর্ডার',
         navPricelist: 'প্রাইস লিস্ট',
-        navHowto: 'অর্ডার নিয়ম',
+        navHowto: 'অর্ডার নিয়ম',
         navTrust: 'কেন আমরা',
         navFaq: 'FAQ',
-        heroPill: 'Noob Gaming-এর সাথে যুক্ত • ম্যানুয়াল Player ID UC টপ-আপ',
+        heroPill: 'Noob Gaming-এর সাথে যুক্ত • ম্যানুয়াল Player ID UC টপ-আপ',
         heroTitleHtml:
-          'সহজ ও নিরাপদ <span class="text-amberAccent">PUBG Mobile UC</span> টপ-আপ — শুধু <span class="text-cyanAccent">Player ID</span> দিয়ে',
+          'সহজ ও নিরাপদ <span class="text-amberAccent">PUBG Mobile UC</span> টপ-আপ — শুধু <span class="text-cyanAccent">Player ID</span> দিয়ে',
         heroSubtitle:
           'DropZone TopUp (Noob Gaming)-এ পছন্দের UC প্যাক বেছে নিন, সংখ্যাসূচক Player ID ও In-Game Name লিখুন এবং bKash, Nagad, Rocket বা Upay Personal নম্বরে অর্ডার সামারি তৈরি করে WhatsApp-এ পাঠান।',
         heroCtaOrder: 'এখনই UC প্যাক বেছে নিন',
@@ -770,7 +975,7 @@
         heroCopyNum: 'কপি করুন',
         heroChannelsText: 'bKash Personal • Nagad Personal • Rocket Personal • Upay Personal',
         heroSafetyTip:
-          'অর্ডার পাঠানোর আগে Player ID (UID)-র প্রতিটি সংখ্যা যাচাই করুন। অ্যাকাউন্টের পাসওয়ার্ড কখনোই প্রয়োজন হয় না।',
+          'অর্ডার পাঠানোর আগে Player ID (UID)-র প্রতিটি সংখ্যা যাচাই করুন। অ্যাকাউন্টের পাসওয়ার্ড কখনোই প্রয়োজন হয় না।',
         step1Pill: 'ধাপ ০১ • UC প্যাক নির্বাচন',
         packagesHeading: 'PUBG Mobile UC প্যাক বেছে নিন',
         packagesSub:
@@ -803,13 +1008,13 @@
         sumLblNote: 'লাস্ট ৪ ডিজিট / রেফারেন্স / নোট:',
         sumLblChannelNote: 'অর্ডার চ্যানেল:',
         sumLblTotal: 'মোট মূল্য:',
-        notProvided: 'এখনো দেওয়া হয়নি',
+        notProvided: 'এখনো দেওয়া হয়নি',
         noneText: 'নেই',
         labelMessagePreview: 'WhatsApp অর্ডার মেসেজ প্রিভিউ',
         btnWhatsappOrder: 'WhatsApp-এ অর্ডার পাঠান',
         btnOrderSupport: 'সাপোর্ট / চ্যাট খুলুন',
         btnCopySummary: 'অর্ডার সামারি কপি করুন',
-        btnShareSummary: 'শেয়ার / কপি সামারি',
+        btnShareSummary: 'শেয়ার / কপি সামারি',
         pricelistKicker: 'BDT রেট তালিকা',
         pricelistHeading: 'PUBG Mobile সম্পূর্ণ UC প্রাইস লিস্ট',
         pricelistNote: 'পেমেন্ট করার আগে অনুগ্রহ করে বর্তমান স্টক ও রেট নিশ্চিত করুন।',
@@ -820,13 +1025,13 @@
         deliveryMethodLabel: 'Player ID (UID) Manual Top-Up',
         chooseBtn: 'বেছে নিন',
         chosenBtn: 'নির্বাচিত',
-        howtoKicker: 'সহজ প্রক্রিয়া',
+        howtoKicker: 'সহজ প্রক্রিয়া',
         howtoHeading: 'কীভাবে অর্ডার করবেন?',
         howtoSteps: [
           {
             num: '১',
             title: 'UC প্যাক ও পেমেন্ট মাধ্যম বেছে নিন',
-            desc: '60 UC (133 BDT) থেকে 1800 UC (3310 BDT) পর্যন্ত প্যাক এবং bKash, Nagad, Rocket বা Upay Personal নির্বাচন করুন।',
+            desc: '60 UC (133 BDT) থেকে 24300 UC (39200 BDT) পর্যন্ত প্যাক এবং bKash, Nagad, Rocket বা Upay Personal নির্বাচন করুন।',
           },
           {
             num: '২',
@@ -844,11 +1049,11 @@
         trustCards: [
           {
             title: 'শুধু Player ID-তে টপ-আপ',
-            desc: 'পাসওয়ার্ড প্রয়োজন নেই—শুধু সংখ্যাসূচক Player ID ও In-Game Name দিলেই ম্যানুয়াল টপ-আপ প্রক্রিয়া শুরু হয়।',
+            desc: 'পাসওয়ার্ড প্রয়োজন নেই—শুধু সংখ্যাসূচক Player ID ও In-Game Name দিলেই ম্যানুয়াল টপ-আপ প্রক্রিয়া শুরু হয়।',
           },
           {
             title: 'Noob Gaming-এর সাথে যুক্ত',
-            desc: 'Noob Gaming কমিউনিটির সাথে সংযুক্ত থাকায় গেমারদের জন্য অর্ডার সামারি ও রেট রাখা হয়েছে পরিষ্কার।',
+            desc: 'Noob Gaming কমিউনিটির সাথে সংযুক্ত থাকায় গেমারদের জন্য অর্ডার সামারি ও রেট রাখা হয়েছে পরিষ্কার।',
           },
           {
             title: '৪টি Personal পেমেন্ট অপশন',
@@ -856,27 +1061,27 @@
           },
           {
             title: 'স্পষ্ট অর্ডার সামারি',
-            desc: 'UID, IGN, UC প্যাক, BDT মূল্য ও পেমেন্ট মাধ্যমসহ রেডি সামারি কপি বা WhatsApp-এ পাঠানো যায়।',
+            desc: 'UID, IGN, UC প্যাক, BDT মূল্য ও পেমেন্ট মাধ্যমসহ রেডি সামারি কপি বা WhatsApp-এ পাঠানো যায়।',
           },
         ],
         faqKicker: 'সচরাচর জিজ্ঞাসা',
         faqHeading: 'সাধারণ প্রশ্ন ও উত্তর (FAQ)',
         faqs: [
           {
-            q: 'UC টপ-আপের জন্য কি PUBG Mobile অ্যাকাউন্টের পাসওয়ার্ড লাগবে?',
-            a: 'না, কখনোই পাসওয়ার্ড প্রয়োজন হয় না। শুধু আপনার সঠিক সংখ্যাসূচক Player ID (UID) এবং In-Game Name দিন।',
+            q: 'UC টপ-আপের জন্য কি PUBG Mobile অ্যাকাউন্টের পাসওয়ার্ড লাগবে?',
+            a: 'না, কখনোই পাসওয়ার্ড প্রয়োজন হয় না। শুধু আপনার সঠিক সংখ্যাসূচক Player ID (UID) এবং In-Game Name দিন।',
           },
           {
             q: 'ভুল Player ID দিলে কী হবে?',
-            a: 'ভুল Player ID-তে UC গেলে তা ফেরত নেওয়া যায় না। তাই অর্ডার করার আগে UID-র প্রতিটি সংখ্যা ভালোভাবে মিলিয়ে নিন।',
+            a: 'ভুল Player ID-তে UC গেলে তা ফেরত নেওয়া যায় না। তাই অর্ডার করার আগে UID-র প্রতিটি সংখ্যা ভালোভাবে মিলিয়ে নিন।',
           },
           {
             q: 'পেমেন্ট করার আগে কী নিশ্চিত করা উচিত?',
-            a: 'পেমেন্ট পাঠানোর আগে বর্তমান স্টক ও BDT রেট যাচাই করে নিন এবং 01866634216 Personal নম্বর মিলিয়ে নিন।',
+            a: 'পেমেন্ট পাঠানোর আগে বর্তমান স্টক ও BDT রেট যাচাই করে নিন এবং 01866634216 Personal নম্বর মিলিয়ে নিন।',
           },
           {
             q: 'অর্ডার এবং সাপোর্ট চ্যাট কি আলাদাভাবে কাজ করে?',
-            a: 'হ্যাঁ, অর্ডার বাটনে চাপলে প্রি-ফিল্ড অর্ডার সামারি কপি ও যুক্ত হয়; আর সাপোর্ট / চ্যাট খুলুন বাটনে চাপলে কোনো অর্ডার সামারি ছাড়া সাধারণ WhatsApp চ্যাট খোলে।',
+            a: 'হ্যাঁ, অর্ডার বাটনে চাপলে প্রি-ফিল্ড অর্ডার সামারি কপি ও যুক্ত হয়; আর সাপোর্ট / চ্যাট খুলুন বাটনে চাপলে কোনো অর্ডার সামারি ছাড়া সাধারণ WhatsApp চ্যাট খোলে।',
           },
         ],
         footerBrand: 'DropZone TopUp • Noob Gaming — PUBG Mobile UC Top-Up',
@@ -885,25 +1090,25 @@
         footerSupportLabel: 'সাপোর্ট / চ্যাট খুলুন',
         waModalOrderTitle: 'WhatsApp অর্ডার গাইড',
         waModalOrderDesc:
-          'আপনার অর্ডার সামারি কপি করা হয়েছে এবং WhatsApp লিংক প্রস্তুত করা হয়েছে। চ্যাট খোলার পর মেসেজ বক্সে লেখা না থাকলে পেস্ট (Paste) করে পাঠিয়ে দিন।',
+          'আপনার অর্ডার সামারি কপি করা হয়েছে এবং WhatsApp লিংক প্রস্তুত করা হয়েছে। চ্যাট খোলার পর মেসেজ বক্সে লেখা না থাকলে পেস্ট (Paste) করে পাঠিয়ে দিন।',
         waModalSupportTitle: 'সাপোর্ট / চ্যাট গাইড',
         waModalSupportDesc:
-          'সাধারণ জিজ্ঞাসা বা সহায়তার জন্য WhatsApp চ্যাট খুলছে। এতে কোনো প্রি-ফিল্ড অর্ডার সামারি যুক্ত করা হয়নি।',
+          'সাধারণ জিজ্ঞাসা বা সহায়তার জন্য WhatsApp চ্যাট খুলছে। এতে কোনো প্রি-ফিল্ড অর্ডার সামারি যুক্ত করা হয়নি।',
         waModalSupportNotice:
-          'শুধুমাত্র সাধারণ সহায়তা বা প্রশ্নের জন্য WhatsApp চ্যাট খুলবে—এতে কোনো অর্ডার সামারি যুক্ত করা হয়নি।',
+          'শুধুমাত্র সাধারণ সহায়তা বা প্রশ্নের জন্য WhatsApp চ্যাট খুলবে—এতে কোনো অর্ডার সামারি যুক্ত করা হয়নি।',
         waModalMsgLabel: 'কপি করা অর্ডার মেসেজ',
         waModalCopyBtn: 'সামারি কপি করুন',
         waModalOpenBtn: 'WhatsApp খুলুন',
         errUidEmpty: 'অনুগ্রহ করে আপনার PUBG Mobile Player ID (UID) লিখুন।',
         errUidNonNumeric: 'Player ID শুধুমাত্র সংখ্যা (0–9) হতে হবে—কোনো অক্ষর বা চিহ্ন দেবেন না।',
-        errUidLength: 'Player ID সাধারণত ৬ থেকে ১৫ সংখ্যার মধ্যে হয়—সঠিক UID লিখুন।',
+        errUidLength: 'Player ID সাধারণত ৬ থেকে ১৫ সংখ্যার মধ্যে হয়—সঠিক UID লিখুন।',
         errIgnEmpty: 'অনুগ্রহ করে আপনার In-Game Name (গেমের নাম) লিখুন।',
-        copiedNumberMsg: (num, ch) => `${ch} নম্বর (${num}) কপি হয়েছে!`,
-        copiedChannelMsg: (ch) => `${ch} কপি হয়েছে!`,
-        copiedSummaryMsg: 'অর্ডার সামারি কপি হয়েছে! WhatsApp-এ পেস্ট করে পাঠাতে পারেন।',
-        sharedSummaryMsg: 'অর্ডার সামারি শেয়ার/কপি করা হয়েছে।',
-        waOrderStatusMsg: 'অর্ডার সামারি কপি হয়েছে! WhatsApp খুলে মেসেজ বক্সে পেস্ট (প্রয়োজনে) করে পাঠান।',
-        waSupportStatusMsg: 'সাধারণ সহায়তার জন্য WhatsApp চ্যাট লিংক প্রস্তুত—এতে কোনো অর্ডার সামারি যুক্ত করা হয়নি।',
+        copiedNumberMsg: (num, ch) => `${ch} নম্বর (${num}) কপি হয়েছে!`,
+        copiedChannelMsg: (ch) => `${ch} কপি হয়েছে!`,
+        copiedSummaryMsg: 'অর্ডার সামারি কপি হয়েছে! WhatsApp-এ পেস্ট করে পাঠাতে পারেন।',
+        sharedSummaryMsg: 'অর্ডার সামারি শেয়ার/কপি করা হয়েছে।',
+        waOrderStatusMsg: 'অর্ডার সামারি কপি হয়েছে! WhatsApp খুলে মেসেজ বক্সে পেস্ট (প্রয়োজনে) করে পাঠান।',
+        waSupportStatusMsg: 'সাধারণ সহায়তার জন্য WhatsApp চ্যাট লিংক প্রস্তুত—এতে কোনো অর্ডার সামারি যুক্ত করা হয়নি।',
         incompleteDetailsHint: 'অর্ডার পাঠানোর আগে সঠিক সংখ্যাসূচক Player ID (UID) ও In-Game Name পূরণ করুন।',
         msgTitle: '🎮 *DropZone TopUp (Noob Gaming) — PUBG Mobile UC অর্ডার*',
         msgUid: 'Player ID (UID)',
@@ -997,7 +1202,7 @@
           {
             num: '1',
             title: 'Select UC Pack & Payment Method',
-            desc: 'Choose any pack from 60 UC (133 BDT) to 1800 UC (3310 BDT) and select bKash, Nagad, Rocket, or Upay Personal.',
+            desc: 'Choose any pack from 60 UC (133 BDT) to 24300 UC (39200 BDT) and select bKash, Nagad, Rocket, or Upay Personal.',
           },
           {
             num: '2',
@@ -1410,8 +1615,8 @@
       if (selectEl) {
         selectEl.value = packId;
       }
-      renderPackagesGrid();
-      renderPriceListTable();
+      syncPackageCardsInDOM();
+      syncPriceListRowsInDOM();
       updateLiveSummaryAndLinks();
 
       if (scrollToForm) {
@@ -1425,7 +1630,7 @@
     function selectPaymentChannel(key) {
       if (!PAYMENT_CHANNELS.some((c) => c.key === key)) return;
       state.paymentKey = key;
-      renderPaymentChannels();
+      syncPaymentChannelButtonsInDOM();
       updateLiveSummaryAndLinks();
     }
 
@@ -1434,10 +1639,10 @@
       state.lang = lang;
       document.documentElement.lang = lang;
       applyStaticTranslations();
-      renderPackageSelectOptions();
-      renderPackagesGrid();
-      renderPaymentChannels();
-      renderPriceListTable();
+      syncPackageSelectOptions();
+      syncPackageCardsInDOM();
+      syncPaymentChannelButtonsInDOM();
+      syncPriceListRowsInDOM();
       renderHowToSteps();
       renderTrustCards();
       renderFaqList();
@@ -1554,112 +1759,101 @@
       document.getElementById('wa-modal-open-btn').textContent = dict.waModalOpenBtn;
     }
 
-    function renderPackageSelectOptions() {
+    function syncPackageSelectOptions() {
       const selectEl = document.getElementById('package-select');
-      selectEl.innerHTML = UC_PACKAGES.map((pack) => {
-        const selectedAttr = pack.id === state.selectedPackId ? 'selected' : '';
-        return `<option value="${pack.id}" ${selectedAttr}>${pack.uc} UC — ${formatBDT(pack.price)}</option>`;
-      }).join('');
+      if (!selectEl) return;
+      Array.from(selectEl.options).forEach((opt) => {
+        const pack = UC_PACKAGES.find((p) => p.id === opt.value);
+        if (pack) {
+          opt.textContent = `${pack.uc} UC — ${formatBDT(pack.price)}`;
+        }
+      });
+      selectEl.value = state.selectedPackId;
     }
 
-    function renderPackagesGrid() {
+    function syncPackageCardsInDOM() {
       const dict = t();
-      const grid = document.getElementById('uc-packages-grid');
-      grid.innerHTML = UC_PACKAGES.map((pack) => {
+      const cards = document.querySelectorAll('#uc-packages-grid [data-pack-card]');
+      cards.forEach((card) => {
+        const packId = card.getAttribute('data-pack-card');
+        const pack = UC_PACKAGES.find((p) => p.id === packId);
+        if (!pack) return;
         const selected = pack.id === state.selectedPackId;
-        return `
-          <button
-            type="button"
-            onclick="selectPackage('${pack.id}', false)"
-            aria-pressed="${selected}"
-            class="text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 ${
-              selected
-                ? 'bg-gradient-to-b from-amberAccent/20 to-surfaceAlt border-amberAccent shadow-goldGlow ring-1 ring-amberAccent/50'
-                : 'glass-card hover:border-slate-500/80'
-            }"
-          >
-            <div class="flex items-center justify-between gap-2">
-              <span class="font-display text-lg sm:text-xl font-extrabold text-white">
-                ${pack.uc} UC
-              </span>
-              <span class="rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
-                selected ? 'bg-amberAccent text-slate-950' : 'bg-slate-800 text-slate-300'
-              }">
-                ${selected ? dict.packSelectedText : dict.packSelectText}
-              </span>
-            </div>
+        card.setAttribute('aria-pressed', String(selected));
+        card.className = selected
+          ? 'text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 bg-gradient-to-b from-amberAccent/20 to-surfaceAlt border-amberAccent shadow-goldGlow ring-1 ring-amberAccent/50'
+          : 'text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 glass-card hover:border-slate-500/80';
 
-            <div>
-              <p class="font-display text-xl sm:text-2xl font-extrabold ${
-                selected ? 'text-amberAccent' : 'text-cyanAccent'
-              }">
-                ${formatBDT(pack.price)}
-              </p>
-              <p class="text-xs text-slate-400 mt-0.5">
-                ${dict.deliveryMethodLabel}
-              </p>
-            </div>
-          </button>
-        `;
-      }).join('');
+        const badge = card.querySelector('[data-pack-badge]');
+        if (badge) {
+          badge.textContent = selected ? dict.packSelectedText : dict.packSelectText;
+          badge.className = selected
+            ? 'rounded-full px-2.5 py-0.5 text-[11px] font-bold bg-amberAccent text-slate-950'
+            : 'rounded-full px-2.5 py-0.5 text-[11px] font-bold bg-slate-800 text-slate-300';
+        }
+
+        const priceEl = card.querySelector('[data-pack-price]');
+        if (priceEl) {
+          priceEl.textContent = formatBDT(pack.price);
+          priceEl.className = selected
+            ? 'font-display text-xl sm:text-2xl font-extrabold text-amberAccent'
+            : 'font-display text-xl sm:text-2xl font-extrabold text-cyanAccent';
+        }
+
+        const methodEl = card.querySelector('[data-pack-method]');
+        if (methodEl) {
+          methodEl.textContent = dict.deliveryMethodLabel;
+        }
+      });
     }
 
-    function renderPaymentChannels() {
+    function syncPaymentChannelButtonsInDOM() {
       const dict = t();
-      const grid = document.getElementById('payment-channels-grid');
       const activeLabel = getSelectedPaymentLabel();
+      const buttons = document.querySelectorAll('#payment-channels-grid [data-pay-btn]');
+      buttons.forEach((btn) => {
+        const key = btn.getAttribute('data-pay-btn');
+        const active = key === state.paymentKey;
+        btn.setAttribute('aria-pressed', String(active));
+        btn.className = active
+          ? 'rounded-xl p-3 text-left border transition-all cursor-pointer bg-cyanAccent/15 border-cyanAccent text-white shadow-cyanGlow'
+          : 'rounded-xl p-3 text-left border transition-all cursor-pointer bg-obsidian/80 border-slate-700/80 text-slate-300 hover:border-slate-500';
 
-      grid.innerHTML = PAYMENT_CHANNELS.map((ch) => {
-        const active = ch.key === state.paymentKey;
-        return `
-          <button
-            type="button"
-            onclick="selectPaymentChannel('${ch.key}')"
-            aria-pressed="${active}"
-            class="rounded-xl p-3 text-left border transition-all cursor-pointer ${
-              active
-                ? 'bg-cyanAccent/15 border-cyanAccent text-white shadow-cyanGlow'
-                : 'bg-obsidian/80 border-slate-700/80 text-slate-300 hover:border-slate-500'
-            }"
-          >
-            <p class="text-xs sm:text-sm font-extrabold leading-snug">${ch.label}</p>
-            <p class="font-mono text-[11px] ${active ? 'text-cyanAccent' : 'text-slate-400'} mt-0.5">
-              ${PAYMENT_NUMBER}
-            </p>
-          </button>
-        `;
-      }).join('');
+        const numEl = btn.querySelector('p.font-mono');
+        if (numEl) {
+          numEl.className = active
+            ? 'font-mono text-[11px] text-cyanAccent mt-0.5'
+            : 'font-mono text-[11px] text-slate-400 mt-0.5';
+        }
+      });
 
       document.getElementById('selected-channel-caption').innerHTML =
         `${dict.selectedChannelPrefix} <span class="font-bold text-cyanAccent">${activeLabel}</span>`;
     }
 
-    function renderPriceListTable() {
+    function syncPriceListRowsInDOM() {
       const dict = t();
-      const tbody = document.getElementById('pricelist-tbody');
-      tbody.innerHTML = UC_PACKAGES.map((pack) => {
-        const selected = pack.id === state.selectedPackId;
-        return `
-          <tr class="${selected ? 'bg-amberAccent/10' : 'hover:bg-slate-800/40'} transition-colors">
-            <td class="py-3.5 px-4 sm:px-6 font-display font-bold text-white whitespace-nowrap">${pack.uc} UC</td>
-            <td class="py-3.5 px-4 sm:px-6 text-slate-300 whitespace-nowrap">${dict.deliveryMethodLabel}</td>
-            <td class="py-3.5 px-4 sm:px-6 font-display font-extrabold text-amberAccent whitespace-nowrap">${formatBDT(pack.price)}</td>
-            <td class="py-3.5 px-4 sm:px-6 text-right whitespace-nowrap">
-              <button
-                type="button"
-                onclick="selectPackage('${pack.id}', true)"
-                class="rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer ${
-                  selected
-                    ? 'bg-amberAccent text-slate-950'
-                    : 'bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700'
-                }"
-              >
-                ${selected ? dict.chosenBtn : dict.chooseBtn}
-              </button>
-            </td>
-          </tr>
-        `;
-      }).join('');
+      const rows = document.querySelectorAll('#pricelist-tbody tr[data-price-row]');
+      rows.forEach((row) => {
+        const packId = row.getAttribute('data-price-row');
+        const selected = packId === state.selectedPackId;
+        row.className = selected
+          ? 'bg-amberAccent/10 transition-colors'
+          : 'hover:bg-slate-800/40 transition-colors';
+
+        const methodCell = row.querySelector('[data-price-method]');
+        if (methodCell) {
+          methodCell.textContent = dict.deliveryMethodLabel;
+        }
+
+        const actionBtn = row.querySelector('[data-price-btn]');
+        if (actionBtn) {
+          actionBtn.textContent = selected ? dict.chosenBtn : dict.chooseBtn;
+          actionBtn.className = selected
+            ? 'rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer bg-amberAccent text-slate-950'
+            : 'rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700';
+        }
+      });
     }
 
     function renderHowToSteps() {
@@ -1734,9 +1928,15 @@
       }
     }
 
-    document.addEventListener('DOMContentLoaded', () => {
-      setLanguage('bn');
-    });
+    function initStorefront() {
+      setLanguage(state.lang);
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initStorefront);
+    } else {
+      initStorefront();
+    }
   </script>
 </body>
 </html>
