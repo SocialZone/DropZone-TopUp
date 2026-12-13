@@ -1,0 +1,1742 @@
+<!DOCTYPE html>
+<html lang="bn" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">DropZone TopUp — Noob Gaming PUBG Mobile UC Top-Up</title>
+  <!-- Google Fonts: Hind Siliguri for Bangla & Inter for English/Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Configure Tailwind theme tokens for dark gaming storefront aesthetics
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Hind Siliguri"', '"Inter"', 'system-ui', 'sans-serif'],
+            display: ['"Inter"', '"Hind Siliguri"', 'system-ui', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+          },
+          colors: {
+            obsidian: '#060a13',
+            surface: '#0d1526',
+            surfaceAlt: '#142038',
+            amberAccent: '#f59e0b',
+            cyanAccent: '#22d3ee',
+            emeraldAccent: '#10b981',
+          },
+          boxShadow: {
+            goldGlow: '0 0 28px -6px rgba(245, 158, 11, 0.35)',
+            cyanGlow: '0 0 24px -6px rgba(34, 211, 238, 0.25)',
+            cardShadow: '0 16px 36px -14px rgba(2, 6, 23, 0.8)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #060a13;
+      color: #f1f5f9;
+      overflow-x: hidden;
+    }
+    .gaming-grid {
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .glass-card {
+      background: linear-gradient(180deg, rgba(15, 25, 45, 0.9) 0%, rgba(9, 15, 29, 0.95) 100%);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+    }
+  </style>
+</head>
+<body class="gaming-grid min-h-screen flex flex-col selection:bg-amberAccent/30 selection:text-amber-200">
+  <!-- Sticky Header Navigation -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/90 bg-obsidian/90 backdrop-blur-md">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between gap-3">
+        <!-- Brand Logo & Name: DropZone TopUp connected with Noob Gaming -->
+        <a href="#top" class="flex items-center gap-3 min-w-0 group">
+          <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-amberAccent to-orange-500 text-slate-950 font-display font-extrabold text-base shadow-goldGlow transition-transform group-hover:scale-105">
+            DZ
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="font-display font-extrabold text-base sm:text-lg tracking-tight text-white">
+                DropZone TopUp
+              </span>
+              <span id="header-badge" class="inline-flex items-center rounded-full bg-cyanAccent/15 border border-cyanAccent/30 px-2 py-0.5 text-[11px] font-semibold text-cyanAccent">
+                Noob Gaming
+              </span>
+            </div>
+            <p id="header-sub" class="truncate text-xs text-slate-400">
+              PUBG Mobile Manual Player ID (UID) UC Top-Up
+            </p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links matching section IDs -->
+        <nav aria-label="Main Navigation" class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-300">
+          <a href="#order-section" id="nav-order" class="hover:text-amberAccent transition-colors py-1">UC প্যাক ও অর্ডার</a>
+          <a href="#pricelist-section" id="nav-pricelist" class="hover:text-amberAccent transition-colors py-1">প্রাইস লিস্ট</a>
+          <a href="#howto-section" id="nav-howto" class="hover:text-amberAccent transition-colors py-1">অর্ডার নিয়ম</a>
+          <a href="#trust-section" id="nav-trust" class="hover:text-amberAccent transition-colors py-1">কেন আমরা</a>
+          <a href="#faq-section" id="nav-faq" class="hover:text-amberAccent transition-colors py-1">FAQ</a>
+        </nav>
+
+        <!-- Language Switcher (Default: Bengali 'bn') -->
+        <div class="flex items-center shrink-0">
+          <div role="group" aria-label="Language Switcher" class="inline-flex rounded-xl bg-surfaceAlt p-1 border border-slate-700/80">
+            <button
+              type="button"
+              id="btn-lang-bn"
+              onclick="setLanguage('bn')"
+              class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all cursor-pointer"
+            >
+              বাংলা
+            </button>
+            <button
+              type="button"
+              id="btn-lang-en"
+              onclick="setLanguage('en')"
+              class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all cursor-pointer"
+            >
+              English
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden border-b border-slate-800/80 pt-10 pb-14 sm:pt-14 sm:pb-20">
+      <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-72 w-[36rem] rounded-full bg-amberAccent/10 blur-3xl"></div>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <!-- Hero Left Column -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="inline-flex flex-wrap items-center gap-2 rounded-full border border-amberAccent/30 bg-amberAccent/10 px-3.5 py-1.5 text-xs sm:text-sm font-semibold text-amber-300">
+              <span class="h-2 w-2 rounded-full bg-emeraldAccent animate-pulse"></span>
+              <span id="hero-pill">Noob Gaming-এর সাথে যুক্ত • ম্যানুয়াল Player ID UC টপ-আপ</span>
+            </div>
+
+            <h1 id="hero-title" class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
+              সহজ ও নিরাপদ <span class="text-amberAccent">PUBG Mobile UC</span> টপ-আপ — শুধু <span class="text-cyanAccent">Player ID</span> দিয়ে
+            </h1>
+
+            <p id="hero-subtitle" class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+              DropZone TopUp (Noob Gaming)-এ পছন্দের UC প্যাক বেছে নিন, সংখ্যাসূচক Player ID ও In-Game Name লিখুন এবং bKash, Nagad, Rocket বা Upay Personal নম্বরে অর্ডার সামারি তৈরি করে WhatsApp-এ পাঠান।
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a
+                href="#order-section"
+                id="hero-cta-order"
+                class="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-amberAccent to-amber-400 px-5 py-3.5 text-sm sm:text-base font-extrabold text-slate-950 shadow-goldGlow hover:brightness-105 transition-all"
+              >
+                <span>এখনই UC প্যাক বেছে নিন</span>
+                <span aria-hidden="true">→</span>
+              </a>
+
+              <a
+                id="hero-support-link"
+                href="https://wa.me/8801799004999"
+                target="_blank"
+                rel="noopener noreferrer"
+                onclick="handleSupportChatClick(event)"
+                class="inline-flex items-center justify-center gap-2 rounded-xl border border-cyanAccent/40 bg-cyanAccent/15 px-5 py-3.5 text-sm sm:text-base font-bold text-cyan-200 hover:bg-cyanAccent/25 transition-all"
+              >
+                <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.42 1.3-1.95 1.35-.52.05-1.01.24-3.41-.71-2.89-1.14-4.73-4.11-4.87-4.3-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.37c.26-.28.57-.35.76-.35.19 0 .38.01.55.01.18 0 .42-.07.65.49.24.58.82 2.01.89 2.16.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.28.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.33 1.44.28.14.45.12.61-.07.17-.19.71-.82.9-1.11.19-.28.38-.24.64-.14.26.09 1.66.78 1.94.92.28.14.47.21.54.33.07.12.07.7-.17 1.38z"/>
+                </svg>
+                <span id="hero-support-btn-text">সাপোর্ট / চ্যাট খুলুন</span>
+              </a>
+
+              <a
+                href="#pricelist-section"
+                id="hero-cta-prices"
+                class="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-surfaceAlt/80 px-4 py-3.5 text-sm sm:text-base font-semibold text-slate-200 hover:border-slate-500 transition-all"
+              >
+                প্রাইস লিস্ট
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Right Quick Info Card -->
+          <div class="lg:col-span-5">
+            <div class="glass-card rounded-2xl p-5 sm:p-6 shadow-cardShadow space-y-4">
+              <div class="flex items-center justify-between border-b border-slate-800 pb-3.5">
+                <div>
+                  <p id="hero-card-kicker" class="text-xs font-semibold uppercase tracking-wider text-cyanAccent">
+                    DropZone TopUp • Noob Gaming
+                  </p>
+                  <h2 id="hero-card-title" class="text-lg font-bold text-white mt-0.5">
+                    দ্রুত পেমেন্ট ও অর্ডার তথ্য
+                  </h2>
+                </div>
+                <span class="rounded-lg bg-emeraldAccent/15 border border-emeraldAccent/30 px-2.5 py-1 text-xs font-bold text-emerald-300">
+                  UID Manual
+                </span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div class="rounded-xl bg-obsidian/75 border border-slate-800 p-3.5">
+                  <p id="hero-stat-start" class="text-xs text-slate-400">শুরু প্যাক</p>
+                  <p class="font-display text-lg font-extrabold text-amberAccent mt-1">60 UC</p>
+                  <p class="text-xs font-semibold text-slate-300">133 BDT</p>
+                </div>
+                <div class="rounded-xl bg-obsidian/75 border border-slate-800 p-3.5">
+                  <p id="hero-stat-max" class="text-xs text-slate-400">সর্বোচ্চ প্যাক</p>
+                  <p class="font-display text-lg font-extrabold text-cyanAccent mt-1">1800 UC</p>
+                  <p class="text-xs font-semibold text-slate-300">3310 BDT</p>
+                </div>
+              </div>
+
+              <div class="rounded-xl bg-obsidian/75 border border-slate-800 p-3.5 space-y-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span id="hero-pay-label" class="text-xs font-semibold text-slate-400">
+                    Personal পেমেন্ট নম্বর (সব ৪ মাধ্যম)
+                  </span>
+                  <span class="text-[11px] font-mono text-amber-300 bg-amberAccent/10 px-2 py-0.5 rounded">
+                    Personal
+                  </span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-base sm:text-lg font-bold text-white tracking-wide">
+                    01866634216
+                  </span>
+                  <button
+                    type="button"
+                    onclick="copyPaymentNumber()"
+                    class="inline-flex items-center gap-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600/80 px-3 py-1.5 text-xs font-bold text-amber-300 transition-colors cursor-pointer"
+                  >
+                    <span id="hero-copy-num-text">কপি করুন</span>
+                  </button>
+                </div>
+                <p id="hero-channels-text" class="text-xs text-slate-400">
+                  bKash Personal • Nagad Personal • Rocket Personal • Upay Personal
+                </p>
+              </div>
+
+              <div class="flex items-start gap-2.5 rounded-xl bg-amberAccent/10 border border-amberAccent/25 p-3 text-xs text-amber-200/95">
+                <span class="text-base leading-none mt-0.5">⚠️</span>
+                <p id="hero-safety-tip">
+                  অর্ডার পাঠানোর আগে Player ID (UID)-র প্রতিটি সংখ্যা যাচাই করুন। অ্যাকাউন্টের পাসওয়ার্ড কখনোই প্রয়োজন হয় না।
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main UC Package Selector & Order Builder Section -->
+    <section id="order-section" class="py-12 sm:py-16 border-b border-slate-800/80">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10">
+        <!-- Step 1: 12 Interactive UC Package Cards -->
+        <div class="space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <span id="step1-pill" class="inline-block text-xs font-bold uppercase tracking-wider text-amberAccent">
+                ধাপ ০১ • UC প্যাক নির্বাচন
+              </span>
+              <h2 id="packages-heading" class="text-2xl sm:text-3xl font-extrabold text-white mt-1">
+                PUBG Mobile UC প্যাক বেছে নিন
+              </h2>
+            </div>
+            <p id="packages-sub" class="text-xs sm:text-sm text-slate-400">
+              যেকোনো প্যাক কার্ডে ক্লিক করলে নিচের অর্ডার ফর্ম ও মোট মূল্য সঙ্গে সঙ্গে আপডেট হবে।
+            </p>
+          </div>
+
+          <div id="uc-packages-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+            <!-- Dynamically rendered -->
+          </div>
+        </div>
+
+        <!-- Step 2: Order Form + Payment Channels + Live Order Summary -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+          <!-- Left Form Column -->
+          <div class="lg:col-span-7 glass-card rounded-2xl p-5 sm:p-7 shadow-cardShadow space-y-6">
+            <div class="border-b border-slate-800 pb-4">
+              <span id="step2-pill" class="inline-block text-xs font-bold uppercase tracking-wider text-cyanAccent">
+                ধাপ ০২ • অর্ডার তথ্য ও পেমেন্ট
+              </span>
+              <h2 id="order-form-heading" class="text-xl sm:text-2xl font-extrabold text-white mt-1">
+                আপনার অর্ডার বিবরণ লিখুন
+              </h2>
+              <p id="order-form-sub" class="text-xs sm:text-sm text-slate-400 mt-1">
+                শুধুমাত্র সংখ্যাসূচক Player ID (UID) এবং In-Game Name দিন।
+              </p>
+            </div>
+
+            <!-- Package Dropdown Selector Synced with Cards -->
+            <div class="space-y-1.5">
+              <label for="package-select" id="label-package-select" class="block text-sm font-bold text-slate-100">
+                নির্বাচিত UC প্যাক ও মূল্য
+              </label>
+              <select
+                id="package-select"
+                onchange="selectPackage(this.value, false)"
+                class="w-full rounded-xl bg-obsidian/90 border border-slate-700 focus:border-amberAccent focus:ring-2 focus:ring-amberAccent/25 px-4 py-3 text-sm sm:text-base font-bold text-white outline-none transition-all cursor-pointer"
+              >
+                <!-- Dynamically populated -->
+              </select>
+            </div>
+
+            <!-- Numeric-only Player ID (UID) Input -->
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <label for="player-id-input" id="label-player-id" class="block text-sm font-bold text-slate-100">
+                  Player ID (UID) <span class="text-rose-400">*</span>
+                </label>
+                <span id="hint-uid-numeric" class="text-xs font-medium text-cyanAccent">
+                  শুধু সংখ্যা (0–9)
+                </span>
+              </div>
+              <input
+                type="text"
+                id="player-id-input"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                autocomplete="off"
+                placeholder="যেমন: 5123456789"
+                oninput="handlePlayerIdInput(event)"
+                class="w-full rounded-xl bg-obsidian/90 border border-slate-700 focus:border-amberAccent focus:ring-2 focus:ring-amberAccent/25 px-4 py-3 font-mono text-base text-white placeholder:text-slate-500 outline-none transition-all"
+              />
+              <p id="player-id-error" class="hidden text-xs font-semibold text-rose-400 pt-0.5"></p>
+              <p id="player-id-helper" class="text-xs text-slate-400">
+                PUBG Mobile প্রোফাইলের ভেতর থেকে আপনার সংখ্যাসূচক Player ID দেখে নিন।
+              </p>
+            </div>
+
+            <!-- In-Game Name (IGN) Input -->
+            <div class="space-y-1.5">
+              <label for="ign-input" id="label-ign" class="block text-sm font-bold text-slate-100">
+                In-Game Name (গেমের নাম) <span class="text-rose-400">*</span>
+              </label>
+              <input
+                type="text"
+                id="ign-input"
+                autocomplete="off"
+                placeholder="যেমন: NoobMasterBD"
+                oninput="handleIgnInput(event)"
+                class="w-full rounded-xl bg-obsidian/90 border border-slate-700 focus:border-amberAccent focus:ring-2 focus:ring-amberAccent/25 px-4 py-3 text-sm sm:text-base text-white placeholder:text-slate-500 outline-none transition-all"
+              />
+              <p id="ign-error" class="hidden text-xs font-semibold text-rose-400 pt-0.5"></p>
+            </div>
+
+            <!-- Payment Method Selector (All 4 Personal on 01866634216) -->
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2 flex-wrap">
+                <label id="label-payment-channel" class="block text-sm font-bold text-slate-100">
+                  পেমেন্ট মাধ্যম নির্বাচন করুন
+                </label>
+                <span id="badge-personal-all" class="text-xs font-semibold text-amber-300 bg-amberAccent/10 border border-amberAccent/25 px-2.5 py-0.5 rounded-full">
+                  সবগুলো Personal • 01866634216
+                </span>
+              </div>
+
+              <div id="payment-channels-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                <!-- Dynamically rendered -->
+              </div>
+
+              <!-- Payment Number & One-Click Copy Controls -->
+              <div class="rounded-xl bg-obsidian/85 border border-slate-700/90 p-4 space-y-3">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div>
+                    <p id="selected-channel-caption" class="text-xs text-slate-400">
+                      নির্বাচিত মাধ্যম: <span class="font-semibold text-cyanAccent">bKash Personal</span>
+                    </p>
+                    <p class="font-mono text-lg sm:text-xl font-extrabold text-white tracking-wider mt-0.5">
+                      01866634216
+                    </p>
+                  </div>
+
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <button
+                      type="button"
+                      onclick="copyPaymentNumber()"
+                      class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-amberAccent hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm px-3.5 py-2.5 transition-all cursor-pointer"
+                    >
+                      <span id="copy-number-btn-text">নম্বর কপি করুন</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      onclick="copySelectedPaymentChannel()"
+                      class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-surfaceAlt hover:bg-slate-700 border border-slate-600 text-slate-100 font-semibold text-xs sm:text-sm px-3 py-2.5 transition-all cursor-pointer"
+                    >
+                      <span id="copy-channel-btn-text">মাধ্যম কপি</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div id="copy-feedback-banner" class="hidden rounded-lg bg-emeraldAccent/15 border border-emeraldAccent/35 px-3 py-2 text-xs font-semibold text-emerald-300"></div>
+              </div>
+            </div>
+
+            <!-- Optional Last 4 Digits / Transaction Reference / Note -->
+            <div class="space-y-1.5">
+              <label for="trx-note-input" id="label-trx-note" class="block text-sm font-bold text-slate-100">
+                লাস্ট ৪ ডিজিট / রেফারেন্স / নোট <span id="label-optional" class="text-xs font-normal text-slate-400">(ঐচ্ছিক)</span>
+              </label>
+              <input
+                type="text"
+                id="trx-note-input"
+                autocomplete="off"
+                placeholder="যেমন: লাস্ট ৪ ডিজিট 4821 বা রেফারেন্স নোট"
+                oninput="handleTrxNoteInput(event)"
+                class="w-full rounded-xl bg-obsidian/90 border border-slate-700 focus:border-amberAccent focus:ring-2 focus:ring-amberAccent/25 px-4 py-3 text-sm sm:text-base text-white placeholder:text-slate-500 outline-none transition-all"
+              />
+            </div>
+          </div>
+
+          <!-- Right Live Order Summary Column -->
+          <div class="lg:col-span-5 glass-card rounded-2xl p-5 sm:p-6 shadow-cardShadow space-y-5 lg:sticky lg:top-20">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3.5">
+              <h2 id="summary-heading" class="text-xl font-extrabold text-white">
+                লাইভ অর্ডার সামারি
+              </h2>
+              <span id="summary-pack-badge" class="rounded-lg bg-amberAccent/15 border border-amberAccent/30 px-2.5 py-1 text-xs font-bold text-amber-300">
+                60 UC
+              </span>
+            </div>
+
+            <!-- Summary Rows -->
+            <dl class="space-y-2.5 text-sm">
+              <div class="flex items-center justify-between gap-3 py-1 border-b border-slate-800/70">
+                <dt id="sum-lbl-uid" class="text-slate-400">Player ID (UID):</dt>
+                <dd id="sum-val-uid" class="font-mono font-bold text-white text-right">এখনো দেওয়া হয়নি</dd>
+              </div>
+              <div class="flex items-center justify-between gap-3 py-1 border-b border-slate-800/70">
+                <dt id="sum-lbl-ign" class="text-slate-400">In-Game Name:</dt>
+                <dd id="sum-val-ign" class="font-semibold text-white text-right">এখনো দেওয়া হয়নি</dd>
+              </div>
+              <div class="flex items-center justify-between gap-3 py-1 border-b border-slate-800/70">
+                <dt id="sum-lbl-pack" class="text-slate-400">UC প্যাক ও মূল্য:</dt>
+                <dd id="sum-val-pack" class="font-bold text-cyanAccent text-right">60 UC • 133 BDT</dd>
+              </div>
+              <div class="flex items-center justify-between gap-3 py-1 border-b border-slate-800/70">
+                <dt id="sum-lbl-payment" class="text-slate-400">পেমেন্ট মাধ্যম:</dt>
+                <dd id="sum-val-payment" class="font-semibold text-slate-100 text-right">bKash Personal (01866634216)</dd>
+              </div>
+              <div class="flex items-center justify-between gap-3 py-1 border-b border-slate-800/70">
+                <dt id="sum-lbl-note" class="text-slate-400">লাস্ট ৪ ডিজিট / রেফারেন্স / নোট:</dt>
+                <dd id="sum-val-note" class="font-medium text-slate-300 text-right">নেই</dd>
+              </div>
+              <div class="flex items-center justify-between gap-3 py-1 border-b border-slate-800/70">
+                <dt id="sum-lbl-channel-note" class="text-slate-400">অর্ডার চ্যানেল:</dt>
+                <dd id="sum-val-channel-note" class="font-semibold text-emerald-300 text-right">WhatsApp</dd>
+              </div>
+              <div class="flex items-center justify-between gap-3 pt-2">
+                <dt id="sum-lbl-total" class="text-base font-extrabold text-white">মোট মূল্য:</dt>
+                <dd id="sum-val-total" class="font-display text-2xl font-extrabold text-amberAccent">133 BDT</dd>
+              </div>
+            </dl>
+
+            <!-- Formatted Order Message Preview -->
+            <div class="space-y-1.5">
+              <label for="order-message-preview" id="label-message-preview" class="block text-xs font-bold uppercase tracking-wider text-slate-400">
+                WhatsApp অর্ডার মেসেজ প্রিভিউ
+              </label>
+              <textarea
+                id="order-message-preview"
+                rows="9"
+                readonly
+                class="w-full rounded-xl bg-obsidian border border-slate-800 p-3 font-mono text-xs text-slate-200 leading-relaxed outline-none resize-none"
+              ></textarea>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="space-y-2.5 pt-1">
+              <a
+                id="whatsapp-order-btn"
+                href="https://wa.me/8801799004999"
+                target="_blank"
+                rel="noopener noreferrer"
+                onclick="handleWhatsAppOrderClick(event)"
+                class="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-500 to-emeraldAccent hover:brightness-105 text-slate-950 font-extrabold text-sm sm:text-base py-3.5 px-4 shadow-lg transition-all"
+              >
+                <svg class="h-5 w-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.42 1.3-1.95 1.35-.52.05-1.01.24-3.41-.71-2.89-1.14-4.73-4.11-4.87-4.3-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.37c.26-.28.57-.35.76-.35.19 0 .38.01.55.01.18 0 .42-.07.65.49.24.58.82 2.01.89 2.16.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.28.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.33 1.44.28.14.45.12.61-.07.17-.19.71-.82.9-1.11.19-.28.38-.24.64-.14.26.09 1.66.78 1.94.92.28.14.47.21.54.33.07.12.07.7-.17 1.38z"/>
+                </svg>
+                <span id="btn-whatsapp-order-label">WhatsApp-এ অর্ডার পাঠান</span>
+              </a>
+
+              <a
+                id="order-support-link"
+                href="https://wa.me/8801799004999"
+                target="_blank"
+                rel="noopener noreferrer"
+                onclick="handleSupportChatClick(event)"
+                class="flex w-full items-center justify-center gap-2 rounded-xl border border-cyanAccent/35 bg-cyanAccent/10 hover:bg-cyanAccent/20 text-cyan-200 font-bold text-xs sm:text-sm py-2.5 px-4 transition-all"
+              >
+                <span id="btn-order-support-label">সাপোর্ট / চ্যাট খুলুন</span>
+              </a>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <button
+                  type="button"
+                  id="btn-copy-summary"
+                  onclick="copyOrderSummaryAction()"
+                  class="flex items-center justify-center gap-2 rounded-xl bg-amberAccent hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm py-3 px-4 transition-all cursor-pointer"
+                >
+                  <span id="btn-copy-summary-label">অর্ডার সামারি কপি করুন</span>
+                </button>
+
+                <button
+                  type="button"
+                  id="btn-share-summary"
+                  onclick="shareOrCopySummaryAction()"
+                  class="flex items-center justify-center gap-2 rounded-xl bg-surfaceAlt hover:bg-slate-700 border border-slate-600/80 text-white font-bold text-xs sm:text-sm py-3 px-4 transition-all cursor-pointer"
+                >
+                  <span id="btn-share-summary-label">শেয়ার / কপি সামারি</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Bilingual Status Banner -->
+            <div id="order-status-box" class="hidden rounded-xl border px-3.5 py-3 text-xs sm:text-sm font-medium space-y-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Price List Section -->
+    <section id="pricelist-section" class="py-12 sm:py-16 border-b border-slate-800/80">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+          <div>
+            <span id="pricelist-kicker" class="text-xs font-bold uppercase tracking-wider text-amberAccent">
+              BDT রেট তালিকা
+            </span>
+            <h2 id="pricelist-heading" class="text-2xl sm:text-3xl font-extrabold text-white mt-1">
+              PUBG Mobile সম্পূর্ণ UC প্রাইস লিস্ট
+            </h2>
+          </div>
+          <p id="pricelist-note" class="text-xs sm:text-sm text-slate-400">
+            পেমেন্ট করার আগে অনুগ্রহ করে বর্তমান স্টক ও রেট নিশ্চিত করুন।
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl overflow-hidden shadow-cardShadow">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-slate-800 bg-obsidian/70 text-xs uppercase tracking-wider text-slate-400">
+                  <th id="th-pack" class="py-3.5 px-4 sm:px-6 font-bold">UC প্যাক</th>
+                  <th id="th-method" class="py-3.5 px-4 sm:px-6 font-bold">ডেলিভারি মাধ্যম</th>
+                  <th id="th-price" class="py-3.5 px-4 sm:px-6 font-bold">মূল্য (BDT)</th>
+                  <th id="th-action" class="py-3.5 px-4 sm:px-6 font-bold text-right">নির্বাচন</th>
+                </tr>
+              </thead>
+              <tbody id="pricelist-tbody" class="divide-y divide-slate-800/80 text-sm">
+                <!-- Dynamically rendered -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Order Section -->
+    <section id="howto-section" class="py-12 sm:py-16 border-b border-slate-800/80">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-8">
+        <div>
+          <span id="howto-kicker" class="text-xs font-bold uppercase tracking-wider text-cyanAccent">
+            সহজ প্রক্রিয়া
+          </span>
+          <h2 id="howto-heading" class="text-2xl sm:text-3xl font-extrabold text-white mt-1">
+            কীভাবে অর্ডার করবেন?
+          </h2>
+        </div>
+
+        <div id="howto-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <!-- Dynamically rendered -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us / Trust Section -->
+    <section id="trust-section" class="py-12 sm:py-16 border-b border-slate-800/80">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-8">
+        <div>
+          <span id="trust-kicker" class="text-xs font-bold uppercase tracking-wider text-amberAccent">
+            বিশ্বাস ও নিরাপত্তা
+          </span>
+          <h2 id="trust-heading" class="text-2xl sm:text-3xl font-extrabold text-white mt-1">
+            কেন DropZone TopUp ও Noob Gaming বেছে নেবেন?
+          </h2>
+        </div>
+
+        <div id="trust-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Dynamically rendered -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq-section" class="py-12 sm:py-16">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="text-center">
+          <span id="faq-kicker" class="text-xs font-bold uppercase tracking-wider text-cyanAccent">
+            সচরাচর জিজ্ঞাসা
+          </span>
+          <h2 id="faq-heading" class="text-2xl sm:text-3xl font-extrabold text-white mt-1">
+            সাধারণ প্রশ্ন ও উত্তর (FAQ)
+          </h2>
+        </div>
+
+        <div id="faq-list" class="space-y-3">
+          <!-- Dynamically rendered -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Footer -->
+  <footer class="border-t border-slate-800 bg-obsidian/95 py-8">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <div class="space-y-1">
+        <p id="footer-brand-line" class="font-display font-bold text-white text-base">
+          DropZone TopUp • Noob Gaming — PUBG Mobile UC Top-Up
+        </p>
+        <p id="footer-payment-line" class="text-xs sm:text-sm text-slate-400">
+          bKash Personal • Nagad Personal • Rocket Personal • Upay Personal: <span class="font-mono text-amber-300 font-semibold">01866634216</span>
+        </p>
+        <p id="footer-disclaimer" class="text-xs text-slate-500">
+          পেমেন্ট করার আগে স্টক ও রেট যাচাই করুন। সঠিক Player ID (UID) প্রদান করা আবশ্যক।
+        </p>
+      </div>
+
+      <a
+        id="footer-support-link"
+        href="https://wa.me/8801799004999"
+        target="_blank"
+        rel="noopener noreferrer"
+        onclick="handleSupportChatClick(event)"
+        class="inline-flex items-center gap-2 rounded-xl border border-cyanAccent/40 bg-cyanAccent/15 px-4 py-2.5 text-xs sm:text-sm font-bold text-cyan-200 hover:bg-cyanAccent/25 transition-colors"
+      >
+        <span id="footer-support-label">সাপোর্ট / চ্যাট খুলুন</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Bilingual WhatsApp Paste / Manual Guide Modal -->
+  <div
+    id="wa-guide-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="wa-modal-title"
+  >
+    <div class="glass-card w-full max-w-lg rounded-2xl p-5 sm:p-6 shadow-cardShadow space-y-4 border border-slate-700">
+      <div class="flex items-start justify-between gap-3 border-b border-slate-800 pb-3">
+        <div>
+          <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-emerald-300">
+            WhatsApp
+          </span>
+          <h3 id="wa-modal-title" class="text-lg sm:text-xl font-extrabold text-white mt-0.5">
+            WhatsApp অর্ডার গাইড
+          </h3>
+        </div>
+        <button
+          type="button"
+          onclick="closeWhatsAppGuideModal()"
+          aria-label="Close modal"
+          class="rounded-lg bg-slate-800 hover:bg-slate-700 px-2.5 py-1 text-sm font-bold text-slate-300 cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+
+      <p id="wa-modal-desc" class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+        আপনার অর্ডার সামারি কপি করা হয়েছে এবং WhatsApp লিংক প্রস্তুত করা হয়েছে। চ্যাট খোলার পর মেসেজ বক্সে লেখা না থাকলে পেস্ট (Paste) করে পাঠিয়ে দিন।
+      </p>
+
+      <div id="wa-modal-summary-block" class="space-y-1.5">
+        <label for="wa-modal-textarea" id="wa-modal-msg-label" class="block text-xs font-bold text-slate-400">
+          কপি করা অর্ডার মেসেজ
+        </label>
+        <textarea
+          id="wa-modal-textarea"
+          rows="7"
+          readonly
+          class="w-full rounded-xl bg-obsidian border border-slate-800 p-3 font-mono text-xs text-slate-200 leading-relaxed outline-none resize-none"
+        ></textarea>
+      </div>
+
+      <div id="wa-modal-support-notice" class="hidden rounded-xl bg-cyanAccent/10 border border-cyanAccent/30 p-3 text-xs text-cyan-100">
+        সাধারণ জিজ্ঞাসা বা সহায়তার জন্য WhatsApp চ্যাট খুলবে—এতে কোনো অর্ডার সামারি যুক্ত করা হয়নি।
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-end gap-2.5 pt-1">
+        <button
+          type="button"
+          id="wa-modal-copy-action"
+          onclick="copyModalSummary()"
+          class="rounded-xl bg-amberAccent hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm px-4 py-2.5 transition-colors cursor-pointer"
+        >
+          <span id="wa-modal-copy-btn">সামারি কপি করুন</span>
+        </button>
+
+        <a
+          id="wa-modal-open-link"
+          href="https://wa.me/8801799004999"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center rounded-xl bg-emeraldAccent hover:brightness-105 text-slate-950 font-extrabold text-xs sm:text-sm px-4 py-2.5 transition-all"
+        >
+          <span id="wa-modal-open-btn">WhatsApp খুলুন</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Underlying WhatsApp link target (never rendered visibly as digits on UI or order text)
+    const WHATSAPP_TARGET_NUMBER = '8801799004999';
+    const WHATSAPP_BASE_URL = `https://wa.me/${WHATSAPP_TARGET_NUMBER}`;
+    const PAYMENT_NUMBER = '01866634216';
+
+    const PAYMENT_CHANNELS = [
+      { key: 'bKash', label: 'bKash Personal' },
+      { key: 'Nagad', label: 'Nagad Personal' },
+      { key: 'Rocket', label: 'Rocket Personal' },
+      { key: 'Upay', label: 'Upay Personal' },
+    ];
+
+    // Exact 12 UC packages and BDT prices
+    const UC_PACKAGES = [
+      { id: '60uc', uc: 60, price: 133 },
+      { id: '120uc', uc: 120, price: 266 },
+      { id: '180uc', uc: 180, price: 399 },
+      { id: '240uc', uc: 240, price: 532 },
+      { id: '300uc', uc: 300, price: 665 },
+      { id: '325uc', uc: 325, price: 590 },
+      { id: '660uc', uc: 660, price: 1180 },
+      { id: '985uc', uc: 985, price: 1770 },
+      { id: '1320uc', uc: 1320, price: 2360 },
+      { id: '1480uc', uc: 1480, price: 2720 },
+      { id: '1645uc', uc: 1645, price: 2950 },
+      { id: '1800uc', uc: 1800, price: 3310 },
+    ];
+
+    // Storefront state with Bengali ('bn') active by default
+    const state = {
+      lang: 'bn',
+      selectedPackId: '60uc',
+      paymentKey: 'bKash',
+      playerId: '',
+      ign: '',
+      trxNote: '',
+      modalMode: 'order',
+    };
+
+    // Bilingual translations (Bengali default + English)
+    const COPY = {
+      bn: {
+        pageTitle: 'DropZone TopUp — Noob Gaming PUBG Mobile UC Top-Up',
+        headerBadge: 'Noob Gaming',
+        headerSub: 'PUBG Mobile Manual Player ID (UID) UC Top-Up',
+        navOrder: 'UC প্যাক ও অর্ডার',
+        navPricelist: 'প্রাইস লিস্ট',
+        navHowto: 'অর্ডার নিয়ম',
+        navTrust: 'কেন আমরা',
+        navFaq: 'FAQ',
+        heroPill: 'Noob Gaming-এর সাথে যুক্ত • ম্যানুয়াল Player ID UC টপ-আপ',
+        heroTitleHtml:
+          'সহজ ও নিরাপদ <span class="text-amberAccent">PUBG Mobile UC</span> টপ-আপ — শুধু <span class="text-cyanAccent">Player ID</span> দিয়ে',
+        heroSubtitle:
+          'DropZone TopUp (Noob Gaming)-এ পছন্দের UC প্যাক বেছে নিন, সংখ্যাসূচক Player ID ও In-Game Name লিখুন এবং bKash, Nagad, Rocket বা Upay Personal নম্বরে অর্ডার সামারি তৈরি করে WhatsApp-এ পাঠান।',
+        heroCtaOrder: 'এখনই UC প্যাক বেছে নিন',
+        heroSupportBtn: 'সাপোর্ট / চ্যাট খুলুন',
+        heroCtaPrices: 'প্রাইস লিস্ট',
+        heroCardKicker: 'DropZone TopUp • Noob Gaming',
+        heroCardTitle: 'দ্রুত পেমেন্ট ও অর্ডার তথ্য',
+        heroStatStart: 'শুরু প্যাক',
+        heroStatMax: 'সর্বোচ্চ প্যাক',
+        heroPayLabel: 'Personal পেমেন্ট নম্বর (সব ৪ মাধ্যম)',
+        heroCopyNum: 'কপি করুন',
+        heroChannelsText: 'bKash Personal • Nagad Personal • Rocket Personal • Upay Personal',
+        heroSafetyTip:
+          'অর্ডার পাঠানোর আগে Player ID (UID)-র প্রতিটি সংখ্যা যাচাই করুন। অ্যাকাউন্টের পাসওয়ার্ড কখনোই প্রয়োজন হয় না।',
+        step1Pill: 'ধাপ ০১ • UC প্যাক নির্বাচন',
+        packagesHeading: 'PUBG Mobile UC প্যাক বেছে নিন',
+        packagesSub:
+          'যেকোনো প্যাক কার্ডে ক্লিক করলে নিচের অর্ডার ফর্ম ও মোট মূল্য সঙ্গে সঙ্গে আপডেট হবে।',
+        packSelectText: 'সিলেক্ট করুন',
+        packSelectedText: 'নির্বাচিত',
+        step2Pill: 'ধাপ ০২ • অর্ডার তথ্য ও পেমেন্ট',
+        orderFormHeading: 'আপনার অর্ডার বিবরণ লিখুন',
+        orderFormSub: 'শুধুমাত্র সংখ্যাসূচক Player ID (UID) এবং In-Game Name দিন।',
+        labelPackageSelect: 'নির্বাচিত UC প্যাক ও মূল্য',
+        labelPlayerId: 'Player ID (UID)',
+        hintUidNumeric: 'শুধু সংখ্যা (0–9)',
+        placeholderUid: 'যেমন: 5123456789',
+        playerIdHelper: 'PUBG Mobile প্রোফাইলের ভেতর থেকে আপনার সংখ্যাসূচক Player ID দেখে নিন।',
+        labelIgn: 'In-Game Name (গেমের নাম)',
+        placeholderIgn: 'যেমন: NoobMasterBD',
+        labelPaymentChannel: 'পেমেন্ট মাধ্যম নির্বাচন করুন',
+        badgePersonalAll: 'সবগুলো Personal • 01866634216',
+        selectedChannelPrefix: 'নির্বাচিত মাধ্যম:',
+        copyNumberBtn: 'নম্বর কপি করুন',
+        copyChannelBtn: 'মাধ্যম কপি',
+        labelTrxNote: 'লাস্ট ৪ ডিজিট / রেফারেন্স / নোট',
+        labelOptional: '(ঐচ্ছিক)',
+        placeholderTrxNote: 'যেমন: লাস্ট ৪ ডিজিট 4821 বা রেফারেন্স নোট',
+        summaryHeading: 'লাইভ অর্ডার সামারি',
+        sumLblUid: 'Player ID (UID):',
+        sumLblIgn: 'In-Game Name:',
+        sumLblPack: 'UC প্যাক ও মূল্য:',
+        sumLblPayment: 'পেমেন্ট মাধ্যম:',
+        sumLblNote: 'লাস্ট ৪ ডিজিট / রেফারেন্স / নোট:',
+        sumLblChannelNote: 'অর্ডার চ্যানেল:',
+        sumLblTotal: 'মোট মূল্য:',
+        notProvided: 'এখনো দেওয়া হয়নি',
+        noneText: 'নেই',
+        labelMessagePreview: 'WhatsApp অর্ডার মেসেজ প্রিভিউ',
+        btnWhatsappOrder: 'WhatsApp-এ অর্ডার পাঠান',
+        btnOrderSupport: 'সাপোর্ট / চ্যাট খুলুন',
+        btnCopySummary: 'অর্ডার সামারি কপি করুন',
+        btnShareSummary: 'শেয়ার / কপি সামারি',
+        pricelistKicker: 'BDT রেট তালিকা',
+        pricelistHeading: 'PUBG Mobile সম্পূর্ণ UC প্রাইস লিস্ট',
+        pricelistNote: 'পেমেন্ট করার আগে অনুগ্রহ করে বর্তমান স্টক ও রেট নিশ্চিত করুন।',
+        thPack: 'UC প্যাক',
+        thMethod: 'ডেলিভারি মাধ্যম',
+        thPrice: 'মূল্য (BDT)',
+        thAction: 'নির্বাচন',
+        deliveryMethodLabel: 'Player ID (UID) Manual Top-Up',
+        chooseBtn: 'বেছে নিন',
+        chosenBtn: 'নির্বাচিত',
+        howtoKicker: 'সহজ প্রক্রিয়া',
+        howtoHeading: 'কীভাবে অর্ডার করবেন?',
+        howtoSteps: [
+          {
+            num: '১',
+            title: 'UC প্যাক ও পেমেন্ট মাধ্যম বেছে নিন',
+            desc: '60 UC (133 BDT) থেকে 1800 UC (3310 BDT) পর্যন্ত প্যাক এবং bKash, Nagad, Rocket বা Upay Personal নির্বাচন করুন।',
+          },
+          {
+            num: '২',
+            title: 'Player ID ও IGN লিখে সামারি দেখুন',
+            desc: 'সঠিক সংখ্যাসূচক Player ID ও In-Game Name লিখুন। চাইলে লাস্ট ৪ ডিজিট, রেফারেন্স বা নোট যুক্ত করুন।',
+          },
+          {
+            num: '৩',
+            title: 'WhatsApp-এ অর্ডার পাঠান ও যাচাই করুন',
+            desc: 'WhatsApp-এ অর্ডার পাঠান বাটনে ক্লিক করে সামারি কপি ও পাঠান এবং পেমেন্টের আগে স্টক ও রেট যাচাই করুন।',
+          },
+        ],
+        trustKicker: 'বিশ্বাস ও নিরাপত্তা',
+        trustHeading: 'কেন DropZone TopUp ও Noob Gaming বেছে নেবেন?',
+        trustCards: [
+          {
+            title: 'শুধু Player ID-তে টপ-আপ',
+            desc: 'পাসওয়ার্ড প্রয়োজন নেই—শুধু সংখ্যাসূচক Player ID ও In-Game Name দিলেই ম্যানুয়াল টপ-আপ প্রক্রিয়া শুরু হয়।',
+          },
+          {
+            title: 'Noob Gaming-এর সাথে যুক্ত',
+            desc: 'Noob Gaming কমিউনিটির সাথে সংযুক্ত থাকায় গেমারদের জন্য অর্ডার সামারি ও রেট রাখা হয়েছে পরিষ্কার।',
+          },
+          {
+            title: '৪টি Personal পেমেন্ট অপশন',
+            desc: '01866634216 নম্বরে bKash Personal, Nagad Personal, Rocket Personal ও Upay Personal সাপোর্ট।',
+          },
+          {
+            title: 'স্পষ্ট অর্ডার সামারি',
+            desc: 'UID, IGN, UC প্যাক, BDT মূল্য ও পেমেন্ট মাধ্যমসহ রেডি সামারি কপি বা WhatsApp-এ পাঠানো যায়।',
+          },
+        ],
+        faqKicker: 'সচরাচর জিজ্ঞাসা',
+        faqHeading: 'সাধারণ প্রশ্ন ও উত্তর (FAQ)',
+        faqs: [
+          {
+            q: 'UC টপ-আপের জন্য কি PUBG Mobile অ্যাকাউন্টের পাসওয়ার্ড লাগবে?',
+            a: 'না, কখনোই পাসওয়ার্ড প্রয়োজন হয় না। শুধু আপনার সঠিক সংখ্যাসূচক Player ID (UID) এবং In-Game Name দিন।',
+          },
+          {
+            q: 'ভুল Player ID দিলে কী হবে?',
+            a: 'ভুল Player ID-তে UC গেলে তা ফেরত নেওয়া যায় না। তাই অর্ডার করার আগে UID-র প্রতিটি সংখ্যা ভালোভাবে মিলিয়ে নিন।',
+          },
+          {
+            q: 'পেমেন্ট করার আগে কী নিশ্চিত করা উচিত?',
+            a: 'পেমেন্ট পাঠানোর আগে বর্তমান স্টক ও BDT রেট যাচাই করে নিন এবং 01866634216 Personal নম্বর মিলিয়ে নিন।',
+          },
+          {
+            q: 'অর্ডার এবং সাপোর্ট চ্যাট কি আলাদাভাবে কাজ করে?',
+            a: 'হ্যাঁ, অর্ডার বাটনে চাপলে প্রি-ফিল্ড অর্ডার সামারি কপি ও যুক্ত হয়; আর সাপোর্ট / চ্যাট খুলুন বাটনে চাপলে কোনো অর্ডার সামারি ছাড়া সাধারণ WhatsApp চ্যাট খোলে।',
+          },
+        ],
+        footerBrand: 'DropZone TopUp • Noob Gaming — PUBG Mobile UC Top-Up',
+        footerPayment: 'bKash Personal • Nagad Personal • Rocket Personal • Upay Personal: 01866634216',
+        footerDisclaimer: 'পেমেন্ট করার আগে স্টক ও রেট যাচাই করুন। সঠিক Player ID (UID) প্রদান করা আবশ্যক।',
+        footerSupportLabel: 'সাপোর্ট / চ্যাট খুলুন',
+        waModalOrderTitle: 'WhatsApp অর্ডার গাইড',
+        waModalOrderDesc:
+          'আপনার অর্ডার সামারি কপি করা হয়েছে এবং WhatsApp লিংক প্রস্তুত করা হয়েছে। চ্যাট খোলার পর মেসেজ বক্সে লেখা না থাকলে পেস্ট (Paste) করে পাঠিয়ে দিন।',
+        waModalSupportTitle: 'সাপোর্ট / চ্যাট গাইড',
+        waModalSupportDesc:
+          'সাধারণ জিজ্ঞাসা বা সহায়তার জন্য WhatsApp চ্যাট খুলছে। এতে কোনো প্রি-ফিল্ড অর্ডার সামারি যুক্ত করা হয়নি।',
+        waModalSupportNotice:
+          'শুধুমাত্র সাধারণ সহায়তা বা প্রশ্নের জন্য WhatsApp চ্যাট খুলবে—এতে কোনো অর্ডার সামারি যুক্ত করা হয়নি।',
+        waModalMsgLabel: 'কপি করা অর্ডার মেসেজ',
+        waModalCopyBtn: 'সামারি কপি করুন',
+        waModalOpenBtn: 'WhatsApp খুলুন',
+        errUidEmpty: 'অনুগ্রহ করে আপনার PUBG Mobile Player ID (UID) লিখুন।',
+        errUidNonNumeric: 'Player ID শুধুমাত্র সংখ্যা (0–9) হতে হবে—কোনো অক্ষর বা চিহ্ন দেবেন না।',
+        errUidLength: 'Player ID সাধারণত ৬ থেকে ১৫ সংখ্যার মধ্যে হয়—সঠিক UID লিখুন।',
+        errIgnEmpty: 'অনুগ্রহ করে আপনার In-Game Name (গেমের নাম) লিখুন।',
+        copiedNumberMsg: (num, ch) => `${ch} নম্বর (${num}) কপি হয়েছে!`,
+        copiedChannelMsg: (ch) => `${ch} কপি হয়েছে!`,
+        copiedSummaryMsg: 'অর্ডার সামারি কপি হয়েছে! WhatsApp-এ পেস্ট করে পাঠাতে পারেন।',
+        sharedSummaryMsg: 'অর্ডার সামারি শেয়ার/কপি করা হয়েছে।',
+        waOrderStatusMsg: 'অর্ডার সামারি কপি হয়েছে! WhatsApp খুলে মেসেজ বক্সে পেস্ট (প্রয়োজনে) করে পাঠান।',
+        waSupportStatusMsg: 'সাধারণ সহায়তার জন্য WhatsApp চ্যাট লিংক প্রস্তুত—এতে কোনো অর্ডার সামারি যুক্ত করা হয়নি।',
+        incompleteDetailsHint: 'অর্ডার পাঠানোর আগে সঠিক সংখ্যাসূচক Player ID (UID) ও In-Game Name পূরণ করুন।',
+        msgTitle: '🎮 *DropZone TopUp (Noob Gaming) — PUBG Mobile UC অর্ডার*',
+        msgUid: 'Player ID (UID)',
+        msgIgn: 'In-Game Name',
+        msgPack: 'UC প্যাক ও মূল্য',
+        msgPayment: 'পেমেন্ট মাধ্যম',
+        msgNumber: 'পেমেন্ট নম্বর',
+        msgNote: 'লাস্ট ৪ ডিজিট / রেফারেন্স / নোট',
+        msgChannel: 'অর্ডার চ্যানেল',
+        msgTotal: 'মোট মূল্য',
+        msgFooter: 'WhatsApp-এর মাধ্যমে অর্ডার পাঠানোর আগে স্টক ও রেট যাচাই করুন।',
+      },
+      en: {
+        pageTitle: 'DropZone TopUp — Noob Gaming PUBG Mobile UC Top-Up',
+        headerBadge: 'Noob Gaming',
+        headerSub: 'PUBG Mobile Manual Player ID (UID) UC Top-Up',
+        navOrder: 'UC Packs & Order',
+        navPricelist: 'Price List',
+        navHowto: 'How to Order',
+        navTrust: 'Why Us',
+        navFaq: 'FAQ',
+        heroPill: 'Affiliated with Noob Gaming • Manual Player ID UC Top-Up',
+        heroTitleHtml:
+          'Fast & Clear <span class="text-amberAccent">PUBG Mobile UC</span> Top-Up — By <span class="text-cyanAccent">Player ID</span> Only',
+        heroSubtitle:
+          'Choose your UC pack on DropZone TopUp (with Noob Gaming), enter your numeric Player ID and In-Game Name, and send your order summary via WhatsApp using bKash, Nagad, Rocket, or Upay Personal.',
+        heroCtaOrder: 'Choose UC Pack Now',
+        heroSupportBtn: 'Open Support Chat',
+        heroCtaPrices: 'Price List',
+        heroCardKicker: 'DropZone TopUp • Noob Gaming',
+        heroCardTitle: 'Quick Payment & Order Info',
+        heroStatStart: 'Starting Pack',
+        heroStatMax: 'Largest Pack',
+        heroPayLabel: 'Personal Payment Number (All 4 Methods)',
+        heroCopyNum: 'Copy',
+        heroChannelsText: 'bKash Personal • Nagad Personal • Rocket Personal • Upay Personal',
+        heroSafetyTip:
+          'Double-check every digit of your Player ID (UID) before ordering. We never ask for your account password.',
+        step1Pill: 'STEP 01 • SELECT UC PACK',
+        packagesHeading: 'Choose Your PUBG Mobile UC Package',
+        packagesSub:
+          'Tap any package card to update the order form, live summary, and total BDT price immediately.',
+        packSelectText: 'Select',
+        packSelectedText: 'Selected',
+        step2Pill: 'STEP 02 • ORDER DETAILS & PAYMENT',
+        orderFormHeading: 'Fill In Your Order Details',
+        orderFormSub: 'Enter your numeric Player ID (UID) and In-Game Name.',
+        labelPackageSelect: 'Selected UC Pack & Price',
+        labelPlayerId: 'Player ID (UID)',
+        hintUidNumeric: 'Digits only (0–9)',
+        placeholderUid: 'e.g. 5123456789',
+        playerIdHelper: 'Find your numeric Player ID inside your PUBG Mobile profile.',
+        labelIgn: 'In-Game Name',
+        placeholderIgn: 'e.g. NoobMasterBD',
+        labelPaymentChannel: 'Select Payment Channel',
+        badgePersonalAll: 'All Personal • 01866634216',
+        selectedChannelPrefix: 'Selected channel:',
+        copyNumberBtn: 'Copy Number',
+        copyChannelBtn: 'Copy Channel',
+        labelTrxNote: 'Last 4 Digits / Reference / Note',
+        labelOptional: '(Optional)',
+        placeholderTrxNote: 'e.g. Last 4 digits 4821 or reference note',
+        summaryHeading: 'Live Order Summary',
+        sumLblUid: 'Player ID (UID):',
+        sumLblIgn: 'In-Game Name:',
+        sumLblPack: 'UC Pack & Price:',
+        sumLblPayment: 'Payment Channel:',
+        sumLblNote: 'Last 4 Digits / Reference / Note:',
+        sumLblChannelNote: 'Order Channel:',
+        sumLblTotal: 'Total Amount:',
+        notProvided: 'Not provided yet',
+        noneText: 'None',
+        labelMessagePreview: 'WhatsApp Order Message Preview',
+        btnWhatsappOrder: 'Send Order on WhatsApp',
+        btnOrderSupport: 'Open Support Chat',
+        btnCopySummary: 'Copy Order Summary',
+        btnShareSummary: 'Share / Copy Summary',
+        pricelistKicker: 'BDT Rate Sheet',
+        pricelistHeading: 'Complete PUBG Mobile UC Price List',
+        pricelistNote: 'Please confirm current stock and rate before sending payment.',
+        thPack: 'UC Pack',
+        thMethod: 'Delivery Method',
+        thPrice: 'Price (BDT)',
+        thAction: 'Action',
+        deliveryMethodLabel: 'Player ID (UID) Manual Top-Up',
+        chooseBtn: 'Select',
+        chosenBtn: 'Selected',
+        howtoKicker: 'Simple Steps',
+        howtoHeading: 'How to Place an Order?',
+        howtoSteps: [
+          {
+            num: '1',
+            title: 'Select UC Pack & Payment Method',
+            desc: 'Choose any pack from 60 UC (133 BDT) to 1800 UC (3310 BDT) and select bKash, Nagad, Rocket, or Upay Personal.',
+          },
+          {
+            num: '2',
+            title: 'Enter Player ID & IGN',
+            desc: 'Provide your numeric Player ID and In-Game Name, plus optional last 4 digits, reference, or note.',
+          },
+          {
+            num: '3',
+            title: 'Send on WhatsApp & Verify',
+            desc: 'Tap Send Order on WhatsApp to copy and open the WhatsApp chat link, and verify stock & rate before paying.',
+          },
+        ],
+        trustKicker: 'Trust & Safety',
+        trustHeading: 'Why Choose DropZone TopUp & Noob Gaming?',
+        trustCards: [
+          {
+            title: 'Player ID Top-Up Only',
+            desc: 'No password needed—just your numeric Player ID and In-Game Name for manual UC top-up.',
+          },
+          {
+            title: 'Connected with Noob Gaming',
+            desc: 'Affiliated with Noob Gaming to provide a clean, structured order experience for players.',
+          },
+          {
+            title: '4 Personal Payment Methods',
+            desc: 'Supports bKash Personal, Nagad Personal, Rocket Personal, and Upay Personal on 01866634216.',
+          },
+          {
+            title: 'Structured Order Summary',
+            desc: 'Formats your UID, IGN, UC pack, BDT amount, and payment method for easy copy or WhatsApp sending.',
+          },
+        ],
+        faqKicker: 'Common Questions',
+        faqHeading: 'Frequently Asked Questions (FAQ)',
+        faqs: [
+          {
+            q: 'Do I need to share my PUBG Mobile password for UC top-up?',
+            a: 'No, never. Only your numeric Player ID (UID) and In-Game Name are required.',
+          },
+          {
+            q: 'What happens if I enter a wrong Player ID?',
+            a: 'UC sent to an incorrect Player ID cannot be reversed or refunded. Always verify every digit of your UID.',
+          },
+          {
+            q: 'What should I check before sending payment?',
+            a: 'Confirm current stock and BDT rate before transferring payment to the 01866634216 Personal account.',
+          },
+          {
+            q: 'Are Order and Support chats separate?',
+            a: 'Yes. Order actions build and copy the pre-filled order summary, while Support Chat opens a clean chat without any order summary text.',
+          },
+        ],
+        footerBrand: 'DropZone TopUp • Noob Gaming — PUBG Mobile UC Top-Up',
+        footerPayment: 'bKash Personal • Nagad Personal • Rocket Personal • Upay Personal: 01866634216',
+        footerDisclaimer: 'Confirm stock and rate before payment. Accurate numeric Player ID (UID) is required.',
+        footerSupportLabel: 'Open Support Chat',
+        waModalOrderTitle: 'WhatsApp Order Guide',
+        waModalOrderDesc:
+          'Your order summary has been copied and your WhatsApp link is ready. If the chat message box does not pre-fill, paste and send.',
+        waModalSupportTitle: 'Support Chat Guide',
+        waModalSupportDesc:
+          'Opening a clean WhatsApp chat for general help or inquiry only—no pre-filled order summary text is attached.',
+        waModalSupportNotice:
+          'General help or inquiry only—this support link does not include or attach any order summary.',
+        waModalMsgLabel: 'Copied Order Message',
+        waModalCopyBtn: 'Copy Summary',
+        waModalOpenBtn: 'Open WhatsApp',
+        errUidEmpty: 'Please enter your PUBG Mobile Player ID (UID).',
+        errUidNonNumeric: 'Player ID must contain digits only (0–9)—no letters or symbols.',
+        errUidLength: 'Player ID is typically 6 to 15 digits long—please enter a valid UID.',
+        errIgnEmpty: 'Please enter your In-Game Name.',
+        copiedNumberMsg: (num, ch) => `${ch} number (${num}) copied!`,
+        copiedChannelMsg: (ch) => `${ch} copied!`,
+        copiedSummaryMsg: 'Order summary copied! Paste into WhatsApp to send.',
+        sharedSummaryMsg: 'Order summary shared/copied.',
+        waOrderStatusMsg: 'Order summary copied! Open WhatsApp and paste (if needed) to send.',
+        waSupportStatusMsg: 'Clean support chat link ready—general help/inquiry only, no order summary attached.',
+        incompleteDetailsHint: 'Please enter a valid numeric Player ID (UID) and In-Game Name before sending.',
+        msgTitle: '🎮 *DropZone TopUp (Noob Gaming) — PUBG Mobile UC অর্ডার*',
+        msgUid: 'Player ID (UID)',
+        msgIgn: 'In-Game Name',
+        msgPack: 'UC প্যাক ও মূল্য',
+        msgPayment: 'পেমেন্ট মাধ্যম',
+        msgNumber: 'পেমেন্ট নম্বর',
+        msgNote: 'লাস্ট ৪ ডিজিট / রেফারেন্স / নোট',
+        msgChannel: 'অর্ডার চ্যানেল',
+        msgTotal: 'মোট মূল্য',
+        msgFooter: 'WhatsApp-এর মাধ্যমে অর্ডার পাঠানোর আগে স্টক ও রেট যাচাই করুন।',
+      },
+    };
+
+    function t() {
+      return COPY[state.lang] || COPY.bn;
+    }
+
+    function getSelectedPack() {
+      return UC_PACKAGES.find((p) => p.id === state.selectedPackId) || UC_PACKAGES[0];
+    }
+
+    function getSelectedPaymentLabel() {
+      const found = PAYMENT_CHANNELS.find((c) => c.key === state.paymentKey);
+      return found ? found.label : 'bKash Personal';
+    }
+
+    function formatBDT(amount) {
+      return `${Number(amount).toLocaleString('en-US')} BDT`;
+    }
+
+    // Validate numeric-only Player ID (UID) and In-Game Name
+    function validateOrderFields(showErrors = false) {
+      const dict = t();
+      const uidInput = document.getElementById('player-id-input');
+      const ignInput = document.getElementById('ign-input');
+      const uidErrorEl = document.getElementById('player-id-error');
+      const ignErrorEl = document.getElementById('ign-error');
+
+      const uid = state.playerId.trim();
+      let uidError = '';
+      if (!uid) {
+        uidError = dict.errUidEmpty;
+      } else if (!/^\d+$/.test(uid)) {
+        uidError = dict.errUidNonNumeric;
+      } else if (uid.length < 6 || uid.length > 15) {
+        uidError = dict.errUidLength;
+      }
+
+      const ign = state.ign.trim();
+      let ignError = '';
+      if (!ign) {
+        ignError = dict.errIgnEmpty;
+      }
+
+      if (showErrors) {
+        if (uidError) {
+          uidErrorEl.textContent = uidError;
+          uidErrorEl.classList.remove('hidden');
+          uidInput.classList.add('border-rose-500');
+        } else {
+          uidErrorEl.textContent = '';
+          uidErrorEl.classList.add('hidden');
+          uidInput.classList.remove('border-rose-500');
+        }
+
+        if (ignError) {
+          ignErrorEl.textContent = ignError;
+          ignErrorEl.classList.remove('hidden');
+          ignInput.classList.add('border-rose-500');
+        } else {
+          ignErrorEl.textContent = '';
+          ignErrorEl.classList.add('hidden');
+          ignInput.classList.remove('border-rose-500');
+        }
+      }
+
+      return {
+        isValid: !uidError && !ignError,
+        uidError,
+        ignError,
+      };
+    }
+
+    // Build formatted order summary text exclusively for Order submission
+    function buildOrderSummaryText() {
+      const dict = t();
+      const pack = getSelectedPack();
+      const paymentLabel = getSelectedPaymentLabel();
+      const uidVal = state.playerId.trim() || dict.notProvided;
+      const ignVal = state.ign.trim() || dict.notProvided;
+      const noteVal = state.trxNote.trim() || dict.noneText;
+      const totalStr = formatBDT(pack.price);
+
+      return [
+        dict.msgTitle,
+        '-----------------------------------',
+        `• *${dict.msgUid}:* ${uidVal}`,
+        `• *${dict.msgIgn}:* ${ignVal}`,
+        `• *${dict.msgPack}:* ${pack.uc} UC (${totalStr})`,
+        `• *${dict.msgPayment}:* ${paymentLabel}`,
+        `• *${dict.msgNumber}:* ${PAYMENT_NUMBER}`,
+        `• *${dict.msgNote}:* ${noteVal}`,
+        `• *${dict.msgChannel}:* WhatsApp`,
+        `• *${dict.msgTotal}:* ${totalStr}`,
+        '-----------------------------------',
+        dict.msgFooter,
+      ].join('\n');
+    }
+
+    // Order link includes pre-filled encoded order summary
+    function buildWhatsAppOrderHref(summaryText) {
+      const text = summaryText || buildOrderSummaryText();
+      return `${WHATSAPP_BASE_URL}?text=${encodeURIComponent(text)}`;
+    }
+
+    // Support link stays clean without any pre-filled order summary text
+    function buildCleanSupportHref() {
+      return WHATSAPP_BASE_URL;
+    }
+
+    // Clipboard copy with textarea fallback
+    async function copyTextToClipboard(text) {
+      if (!text) return false;
+      try {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+      } catch (_) {
+        // Fallback below
+      }
+
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        const copied = document.execCommand('copy');
+        document.body.removeChild(ta);
+        return copied;
+      } catch (_) {
+        return false;
+      }
+    }
+
+    function showPaymentCopyFeedback(msg) {
+      const banner = document.getElementById('copy-feedback-banner');
+      banner.textContent = msg;
+      banner.classList.remove('hidden');
+      clearTimeout(window.__payCopyTimer);
+      window.__payCopyTimer = setTimeout(() => {
+        banner.classList.add('hidden');
+      }, 2800);
+    }
+
+    function showOrderStatus(msg, tone = 'info') {
+      const box = document.getElementById('order-status-box');
+      box.className = 'rounded-xl border px-3.5 py-3 text-xs sm:text-sm font-medium space-y-2';
+      if (tone === 'success') {
+        box.classList.add('bg-emeraldAccent/15', 'border-emeraldAccent/40', 'text-emerald-200');
+      } else if (tone === 'warn') {
+        box.classList.add('bg-amberAccent/15', 'border-amberAccent/40', 'text-amber-200');
+      } else {
+        box.classList.add('bg-cyanAccent/10', 'border-cyanAccent/35', 'text-cyan-100');
+      }
+      box.innerHTML = `<p>${msg}</p>`;
+      box.classList.remove('hidden');
+    }
+
+    async function copyPaymentNumber() {
+      const dict = t();
+      const ch = getSelectedPaymentLabel();
+      await copyTextToClipboard(PAYMENT_NUMBER);
+      showPaymentCopyFeedback(dict.copiedNumberMsg(PAYMENT_NUMBER, ch));
+    }
+
+    async function copySelectedPaymentChannel() {
+      const dict = t();
+      const ch = getSelectedPaymentLabel();
+      await copyTextToClipboard(`${ch} (${PAYMENT_NUMBER})`);
+      showPaymentCopyFeedback(dict.copiedChannelMsg(`${ch} (${PAYMENT_NUMBER})`));
+    }
+
+    async function copyOrderSummaryAction() {
+      const dict = t();
+      const validation = validateOrderFields(true);
+      const summary = buildOrderSummaryText();
+      await copyTextToClipboard(summary);
+
+      if (!validation.isValid) {
+        showOrderStatus(`${dict.copiedSummaryMsg} ${dict.incompleteDetailsHint}`, 'warn');
+      } else {
+        showOrderStatus(dict.copiedSummaryMsg, 'success');
+      }
+    }
+
+    async function shareOrCopySummaryAction() {
+      const dict = t();
+      const validation = validateOrderFields(true);
+      const summary = buildOrderSummaryText();
+
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: 'DropZone TopUp — PUBG Mobile UC Order',
+            text: summary,
+          });
+          showOrderStatus(dict.sharedSummaryMsg, 'success');
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+
+      await copyTextToClipboard(summary);
+      if (!validation.isValid) {
+        showOrderStatus(`${dict.copiedSummaryMsg} ${dict.incompleteDetailsHint}`, 'warn');
+      } else {
+        showOrderStatus(dict.copiedSummaryMsg, 'success');
+      }
+    }
+
+    function syncModalAppearance() {
+      const dict = t();
+      const summaryBlock = document.getElementById('wa-modal-summary-block');
+      const supportNotice = document.getElementById('wa-modal-support-notice');
+      const copyBtn = document.getElementById('wa-modal-copy-action');
+
+      if (state.modalMode === 'support') {
+        document.getElementById('wa-modal-title').textContent = dict.waModalSupportTitle;
+        document.getElementById('wa-modal-desc').textContent = dict.waModalSupportDesc;
+        supportNotice.textContent = dict.waModalSupportNotice;
+        summaryBlock.classList.add('hidden');
+        supportNotice.classList.remove('hidden');
+        copyBtn.classList.add('hidden');
+        document.getElementById('wa-modal-open-link').href = buildCleanSupportHref();
+      } else {
+        document.getElementById('wa-modal-title').textContent = dict.waModalOrderTitle;
+        document.getElementById('wa-modal-desc').textContent = dict.waModalOrderDesc;
+        summaryBlock.classList.remove('hidden');
+        supportNotice.classList.add('hidden');
+        copyBtn.classList.remove('hidden');
+        const summary = buildOrderSummaryText();
+        document.getElementById('wa-modal-textarea').value = summary;
+        document.getElementById('wa-modal-open-link').href = buildWhatsAppOrderHref(summary);
+      }
+    }
+
+    function openWhatsAppOrderModal(summaryText, href) {
+      state.modalMode = 'order';
+      syncModalAppearance();
+      document.getElementById('wa-modal-textarea').value = summaryText;
+      document.getElementById('wa-modal-open-link').href = href;
+      document.getElementById('wa-guide-modal').classList.remove('hidden');
+    }
+
+    function openSupportChatModal() {
+      state.modalMode = 'support';
+      syncModalAppearance();
+      document.getElementById('wa-guide-modal').classList.remove('hidden');
+    }
+
+    function closeWhatsAppGuideModal() {
+      document.getElementById('wa-guide-modal').classList.add('hidden');
+    }
+
+    async function copyModalSummary() {
+      const dict = t();
+      const txt = document.getElementById('wa-modal-textarea').value;
+      await copyTextToClipboard(txt);
+      showOrderStatus(dict.copiedSummaryMsg, 'success');
+    }
+
+    // Order flow: validates inputs, builds & copies order summary, and sets pre-filled order URL
+    async function handleWhatsAppOrderClick() {
+      const dict = t();
+      const validation = validateOrderFields(true);
+      const summary = buildOrderSummaryText();
+      const href = buildWhatsAppOrderHref(summary);
+
+      document.getElementById('whatsapp-order-btn').href = href;
+      await copyTextToClipboard(summary);
+      openWhatsAppOrderModal(summary, href);
+
+      if (!validation.isValid) {
+        showOrderStatus(`${dict.waOrderStatusMsg} ${dict.incompleteDetailsHint}`, 'warn');
+      } else {
+        showOrderStatus(dict.waOrderStatusMsg, 'success');
+      }
+    }
+
+    // Separate Support flow: clean support chat URL with no pre-filled order summary attached
+    function handleSupportChatClick() {
+      const dict = t();
+      const cleanHref = buildCleanSupportHref();
+      document.getElementById('hero-support-link').href = cleanHref;
+      document.getElementById('order-support-link').href = cleanHref;
+      document.getElementById('footer-support-link').href = cleanHref;
+      openSupportChatModal();
+      showOrderStatus(dict.waSupportStatusMsg, 'info');
+    }
+
+    function handlePlayerIdInput(event) {
+      const raw = event.target.value || '';
+      const digitsOnly = raw.replace(/\D/g, '');
+      if (raw !== digitsOnly) {
+        event.target.value = digitsOnly;
+      }
+      state.playerId = digitsOnly;
+      validateOrderFields(true);
+      updateLiveSummaryAndLinks();
+    }
+
+    function handleIgnInput(event) {
+      state.ign = event.target.value || '';
+      validateOrderFields(true);
+      updateLiveSummaryAndLinks();
+    }
+
+    function handleTrxNoteInput(event) {
+      state.trxNote = event.target.value || '';
+      updateLiveSummaryAndLinks();
+    }
+
+    function selectPackage(packId, scrollToForm = false) {
+      if (!UC_PACKAGES.some((p) => p.id === packId)) return;
+      state.selectedPackId = packId;
+      const selectEl = document.getElementById('package-select');
+      if (selectEl) {
+        selectEl.value = packId;
+      }
+      renderPackagesGrid();
+      renderPriceListTable();
+      updateLiveSummaryAndLinks();
+
+      if (scrollToForm) {
+        const target = document.getElementById('order-form-heading');
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+    }
+
+    function selectPaymentChannel(key) {
+      if (!PAYMENT_CHANNELS.some((c) => c.key === key)) return;
+      state.paymentKey = key;
+      renderPaymentChannels();
+      updateLiveSummaryAndLinks();
+    }
+
+    function setLanguage(lang) {
+      if (lang !== 'bn' && lang !== 'en') return;
+      state.lang = lang;
+      document.documentElement.lang = lang;
+      applyStaticTranslations();
+      renderPackageSelectOptions();
+      renderPackagesGrid();
+      renderPaymentChannels();
+      renderPriceListTable();
+      renderHowToSteps();
+      renderTrustCards();
+      renderFaqList();
+      validateOrderFields(false);
+      updateLiveSummaryAndLinks();
+      if (!document.getElementById('wa-guide-modal').classList.contains('hidden')) {
+        syncModalAppearance();
+      }
+    }
+
+    function applyStaticTranslations() {
+      const dict = t();
+      document.getElementById('page-title').textContent = dict.pageTitle;
+
+      const btnBn = document.getElementById('btn-lang-bn');
+      const btnEn = document.getElementById('btn-lang-en');
+      if (state.lang === 'bn') {
+        btnBn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-amberAccent text-slate-950 shadow transition-all cursor-pointer';
+        btnEn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-300 hover:text-white transition-all cursor-pointer';
+      } else {
+        btnEn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-amberAccent text-slate-950 shadow transition-all cursor-pointer';
+        btnBn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-300 hover:text-white transition-all cursor-pointer';
+      }
+
+      document.getElementById('header-badge').textContent = dict.headerBadge;
+      document.getElementById('header-sub').textContent = dict.headerSub;
+      document.getElementById('nav-order').textContent = dict.navOrder;
+      document.getElementById('nav-pricelist').textContent = dict.navPricelist;
+      document.getElementById('nav-howto').textContent = dict.navHowto;
+      document.getElementById('nav-trust').textContent = dict.navTrust;
+      document.getElementById('nav-faq').textContent = dict.navFaq;
+
+      document.getElementById('hero-pill').textContent = dict.heroPill;
+      document.getElementById('hero-title').innerHTML = dict.heroTitleHtml;
+      document.getElementById('hero-subtitle').textContent = dict.heroSubtitle;
+      document.getElementById('hero-cta-order').innerHTML = `<span>${dict.heroCtaOrder}</span><span aria-hidden="true">→</span>`;
+      document.getElementById('hero-support-btn-text').textContent = dict.heroSupportBtn;
+      document.getElementById('hero-cta-prices').textContent = dict.heroCtaPrices;
+
+      document.getElementById('hero-card-kicker').textContent = dict.heroCardKicker;
+      document.getElementById('hero-card-title').textContent = dict.heroCardTitle;
+      document.getElementById('hero-stat-start').textContent = dict.heroStatStart;
+      document.getElementById('hero-stat-max').textContent = dict.heroStatMax;
+      document.getElementById('hero-pay-label').textContent = dict.heroPayLabel;
+      document.getElementById('hero-copy-num-text').textContent = dict.heroCopyNum;
+      document.getElementById('hero-channels-text').textContent = dict.heroChannelsText;
+      document.getElementById('hero-safety-tip').textContent = dict.heroSafetyTip;
+
+      document.getElementById('step1-pill').textContent = dict.step1Pill;
+      document.getElementById('packages-heading').textContent = dict.packagesHeading;
+      document.getElementById('packages-sub').textContent = dict.packagesSub;
+
+      document.getElementById('step2-pill').textContent = dict.step2Pill;
+      document.getElementById('order-form-heading').textContent = dict.orderFormHeading;
+      document.getElementById('order-form-sub').textContent = dict.orderFormSub;
+      document.getElementById('label-package-select').textContent = dict.labelPackageSelect;
+
+      document.getElementById('label-player-id').innerHTML = `${dict.labelPlayerId} <span class="text-rose-400">*</span>`;
+      document.getElementById('hint-uid-numeric').textContent = dict.hintUidNumeric;
+      document.getElementById('player-id-input').placeholder = dict.placeholderUid;
+      document.getElementById('player-id-helper').textContent = dict.playerIdHelper;
+
+      document.getElementById('label-ign').innerHTML = `${dict.labelIgn} <span class="text-rose-400">*</span>`;
+      document.getElementById('ign-input').placeholder = dict.placeholderIgn;
+
+      document.getElementById('label-payment-channel').textContent = dict.labelPaymentChannel;
+      document.getElementById('badge-personal-all').textContent = dict.badgePersonalAll;
+      document.getElementById('copy-number-btn-text').textContent = dict.copyNumberBtn;
+      document.getElementById('copy-channel-btn-text').textContent = dict.copyChannelBtn;
+
+      document.getElementById('label-trx-note').innerHTML = `${dict.labelTrxNote} <span class="text-xs font-normal text-slate-400">${dict.labelOptional}</span>`;
+      document.getElementById('trx-note-input').placeholder = dict.placeholderTrxNote;
+
+      document.getElementById('summary-heading').textContent = dict.summaryHeading;
+      document.getElementById('sum-lbl-uid').textContent = dict.sumLblUid;
+      document.getElementById('sum-lbl-ign').textContent = dict.sumLblIgn;
+      document.getElementById('sum-lbl-pack').textContent = dict.sumLblPack;
+      document.getElementById('sum-lbl-payment').textContent = dict.sumLblPayment;
+      document.getElementById('sum-lbl-note').textContent = dict.sumLblNote;
+      document.getElementById('sum-lbl-channel-note').textContent = dict.sumLblChannelNote;
+      document.getElementById('sum-val-channel-note').textContent = 'WhatsApp';
+      document.getElementById('sum-lbl-total').textContent = dict.sumLblTotal;
+      document.getElementById('label-message-preview').textContent = dict.labelMessagePreview;
+
+      document.getElementById('btn-whatsapp-order-label').textContent = dict.btnWhatsappOrder;
+      document.getElementById('btn-order-support-label').textContent = dict.btnOrderSupport;
+      document.getElementById('btn-copy-summary-label').textContent = dict.btnCopySummary;
+      document.getElementById('btn-share-summary-label').textContent = dict.btnShareSummary;
+
+      document.getElementById('pricelist-kicker').textContent = dict.pricelistKicker;
+      document.getElementById('pricelist-heading').textContent = dict.pricelistHeading;
+      document.getElementById('pricelist-note').textContent = dict.pricelistNote;
+      document.getElementById('th-pack').textContent = dict.thPack;
+      document.getElementById('th-method').textContent = dict.thMethod;
+      document.getElementById('th-price').textContent = dict.thPrice;
+      document.getElementById('th-action').textContent = dict.thAction;
+
+      document.getElementById('howto-kicker').textContent = dict.howtoKicker;
+      document.getElementById('howto-heading').textContent = dict.howtoHeading;
+
+      document.getElementById('trust-kicker').textContent = dict.trustKicker;
+      document.getElementById('trust-heading').textContent = dict.trustHeading;
+
+      document.getElementById('faq-kicker').textContent = dict.faqKicker;
+      document.getElementById('faq-heading').textContent = dict.faqHeading;
+
+      document.getElementById('footer-brand-line').textContent = dict.footerBrand;
+      document.getElementById('footer-payment-line').textContent = dict.footerPayment;
+      document.getElementById('footer-disclaimer').textContent = dict.footerDisclaimer;
+      document.getElementById('footer-support-label').textContent = dict.footerSupportLabel;
+
+      document.getElementById('wa-modal-msg-label').textContent = dict.waModalMsgLabel;
+      document.getElementById('wa-modal-copy-btn').textContent = dict.waModalCopyBtn;
+      document.getElementById('wa-modal-open-btn').textContent = dict.waModalOpenBtn;
+    }
+
+    function renderPackageSelectOptions() {
+      const selectEl = document.getElementById('package-select');
+      selectEl.innerHTML = UC_PACKAGES.map((pack) => {
+        const selectedAttr = pack.id === state.selectedPackId ? 'selected' : '';
+        return `<option value="${pack.id}" ${selectedAttr}>${pack.uc} UC — ${formatBDT(pack.price)}</option>`;
+      }).join('');
+    }
+
+    function renderPackagesGrid() {
+      const dict = t();
+      const grid = document.getElementById('uc-packages-grid');
+      grid.innerHTML = UC_PACKAGES.map((pack) => {
+        const selected = pack.id === state.selectedPackId;
+        return `
+          <button
+            type="button"
+            onclick="selectPackage('${pack.id}', false)"
+            aria-pressed="${selected}"
+            class="text-left rounded-2xl p-4 sm:p-5 transition-all cursor-pointer border flex flex-col justify-between gap-3 ${
+              selected
+                ? 'bg-gradient-to-b from-amberAccent/20 to-surfaceAlt border-amberAccent shadow-goldGlow ring-1 ring-amberAccent/50'
+                : 'glass-card hover:border-slate-500/80'
+            }"
+          >
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-display text-lg sm:text-xl font-extrabold text-white">
+                ${pack.uc} UC
+              </span>
+              <span class="rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
+                selected ? 'bg-amberAccent text-slate-950' : 'bg-slate-800 text-slate-300'
+              }">
+                ${selected ? dict.packSelectedText : dict.packSelectText}
+              </span>
+            </div>
+
+            <div>
+              <p class="font-display text-xl sm:text-2xl font-extrabold ${
+                selected ? 'text-amberAccent' : 'text-cyanAccent'
+              }">
+                ${formatBDT(pack.price)}
+              </p>
+              <p class="text-xs text-slate-400 mt-0.5">
+                ${dict.deliveryMethodLabel}
+              </p>
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderPaymentChannels() {
+      const dict = t();
+      const grid = document.getElementById('payment-channels-grid');
+      const activeLabel = getSelectedPaymentLabel();
+
+      grid.innerHTML = PAYMENT_CHANNELS.map((ch) => {
+        const active = ch.key === state.paymentKey;
+        return `
+          <button
+            type="button"
+            onclick="selectPaymentChannel('${ch.key}')"
+            aria-pressed="${active}"
+            class="rounded-xl p-3 text-left border transition-all cursor-pointer ${
+              active
+                ? 'bg-cyanAccent/15 border-cyanAccent text-white shadow-cyanGlow'
+                : 'bg-obsidian/80 border-slate-700/80 text-slate-300 hover:border-slate-500'
+            }"
+          >
+            <p class="text-xs sm:text-sm font-extrabold leading-snug">${ch.label}</p>
+            <p class="font-mono text-[11px] ${active ? 'text-cyanAccent' : 'text-slate-400'} mt-0.5">
+              ${PAYMENT_NUMBER}
+            </p>
+          </button>
+        `;
+      }).join('');
+
+      document.getElementById('selected-channel-caption').innerHTML =
+        `${dict.selectedChannelPrefix} <span class="font-bold text-cyanAccent">${activeLabel}</span>`;
+    }
+
+    function renderPriceListTable() {
+      const dict = t();
+      const tbody = document.getElementById('pricelist-tbody');
+      tbody.innerHTML = UC_PACKAGES.map((pack) => {
+        const selected = pack.id === state.selectedPackId;
+        return `
+          <tr class="${selected ? 'bg-amberAccent/10' : 'hover:bg-slate-800/40'} transition-colors">
+            <td class="py-3.5 px-4 sm:px-6 font-display font-bold text-white whitespace-nowrap">${pack.uc} UC</td>
+            <td class="py-3.5 px-4 sm:px-6 text-slate-300 whitespace-nowrap">${dict.deliveryMethodLabel}</td>
+            <td class="py-3.5 px-4 sm:px-6 font-display font-extrabold text-amberAccent whitespace-nowrap">${formatBDT(pack.price)}</td>
+            <td class="py-3.5 px-4 sm:px-6 text-right whitespace-nowrap">
+              <button
+                type="button"
+                onclick="selectPackage('${pack.id}', true)"
+                class="rounded-lg px-3 py-1.5 text-xs font-bold transition-all cursor-pointer ${
+                  selected
+                    ? 'bg-amberAccent text-slate-950'
+                    : 'bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700'
+                }"
+              >
+                ${selected ? dict.chosenBtn : dict.chooseBtn}
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderHowToSteps() {
+      const dict = t();
+      const grid = document.getElementById('howto-grid');
+      grid.innerHTML = dict.howtoSteps.map((step) => `
+        <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-3">
+          <div class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-cyanAccent/15 border border-cyanAccent/35 font-display font-extrabold text-cyanAccent">
+            ${step.num}
+          </div>
+          <h3 class="text-lg font-bold text-white">${step.title}</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">${step.desc}</p>
+        </div>
+      `).join('');
+    }
+
+    function renderTrustCards() {
+      const dict = t();
+      const grid = document.getElementById('trust-grid');
+      grid.innerHTML = dict.trustCards.map((card) => `
+        <div class="glass-card rounded-2xl p-5 space-y-2.5">
+          <h3 class="text-base sm:text-lg font-bold text-amber-300">${card.title}</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">${card.desc}</p>
+        </div>
+      `).join('');
+    }
+
+    function renderFaqList() {
+      const dict = t();
+      const list = document.getElementById('faq-list');
+      list.innerHTML = dict.faqs.map((faq) => `
+        <details class="glass-card rounded-2xl p-4 sm:p-5 group">
+          <summary class="flex items-center justify-between gap-3 font-bold text-sm sm:text-base text-white cursor-pointer list-none">
+            <span>${faq.q}</span>
+            <span class="text-amberAccent text-lg transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-slate-800/80 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            ${faq.a}
+          </p>
+        </details>
+      `).join('');
+    }
+
+    function updateLiveSummaryAndLinks() {
+      const dict = t();
+      const pack = getSelectedPack();
+      const paymentLabel = getSelectedPaymentLabel();
+      const totalFormatted = formatBDT(pack.price);
+
+      document.getElementById('summary-pack-badge').textContent = `${pack.uc} UC`;
+      document.getElementById('sum-val-uid').textContent = state.playerId.trim() || dict.notProvided;
+      document.getElementById('sum-val-ign').textContent = state.ign.trim() || dict.notProvided;
+      document.getElementById('sum-val-pack').textContent = `${pack.uc} UC • ${totalFormatted}`;
+      document.getElementById('sum-val-payment').textContent = `${paymentLabel} (${PAYMENT_NUMBER})`;
+      document.getElementById('sum-val-note').textContent = state.trxNote.trim() || dict.noneText;
+      document.getElementById('sum-val-channel-note').textContent = 'WhatsApp';
+      document.getElementById('sum-val-total').textContent = totalFormatted;
+
+      const summaryText = buildOrderSummaryText();
+      document.getElementById('order-message-preview').value = summaryText;
+
+      const waOrderHref = buildWhatsAppOrderHref(summaryText);
+      const cleanSupportHref = buildCleanSupportHref();
+      document.getElementById('whatsapp-order-btn').href = waOrderHref;
+      document.getElementById('hero-support-link').href = cleanSupportHref;
+      document.getElementById('order-support-link').href = cleanSupportHref;
+      document.getElementById('footer-support-link').href = cleanSupportHref;
+      if (state.modalMode === 'support') {
+        document.getElementById('wa-modal-open-link').href = cleanSupportHref;
+      } else {
+        document.getElementById('wa-modal-open-link').href = waOrderHref;
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      setLanguage('bn');
+    });
+  </script>
+</body>
+</html>
